@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page Not Found — Dakahlia Agricultural Development</title>
+<meta name="description" content="The page you're looking for isn't available. Return to Dakahlia Agricultural Development to explore our products, story and certifications.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="/assets/dakahlia-logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/site.css">
+<style>
+.nf-hero{
+  position:relative;overflow:hidden;background:var(--navy-950);color:#fff;
+  min-height:74vh;display:flex;align-items:center;
+}
+.nf-hero__bg{
+  position:absolute;inset:0;opacity:.24;
+  background-image:url('/assets/img/hero.jpg');
+  background-size:cover;background-position:center 42%;
+}
+.nf-hero__bg::after{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(to top,rgba(14,26,56,.96) 10%,rgba(14,26,56,.72) 100%);
+}
+.nf-ghost{
+  position:absolute;inset:0;display:flex;align-items:center;justify-content:center;
+  font-family:var(--f-display);font-weight:300;font-size:clamp(9rem,26vw,22rem);
+  line-height:1;color:rgba(255,255,255,.05);letter-spacing:-.03em;
+  pointer-events:none;user-select:none;z-index:1;
+}
+.nf-hero__in{position:relative;z-index:2;text-align:center;margin-inline:auto;max-width:680px;padding-block:60px}
+.nf-hero__title{margin-top:8px}
+.nf-hero__sub{margin-top:22px;color:rgba(255,255,255,.78);font-weight:300}
+.nf-actions{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:36px}
+.nf-links{max-width:820px;margin-inline:auto;text-align:center}
+.nf-links .chip{padding:10px 20px;font-size:13.5px;font-weight:500;color:var(--navy-950);transition:border-color .3s var(--ease),color .3s var(--ease),background .3s var(--ease)}
+.nf-links .chip:hover{border-color:var(--navy);color:var(--navy);background:var(--parchment)}
+.nf-note{margin-top:40px;font-size:14px;color:var(--steel)}
+.nf-note a{color:var(--navy);border-bottom:1px solid var(--line);transition:border-color .3s}
+.nf-note a:hover{border-color:var(--navy)}
+</style>
+</head>
+<body class="has-hero" data-ar-href="/ar/404.html">
+
+<!--#include partials/header.html-->
+<!--#include partials/mobmenu.html-->
+
+<main id="main">
+
+<!-- ══════════════ 404 HERO ══════════════ -->
+<section class="nf-hero">
+  <div class="nf-hero__bg"></div>
+  <div class="nf-ghost" aria-hidden="true">404</div>
+  <div class="wrap">
+    <div class="nf-hero__in">
+      <p class="eyebrow eyebrow--light" style="justify-content:center">Error 404</p>
+      <h1 class="h-xl nf-hero__title">This page has been harvested elsewhere.</h1>
+      <p class="lead nf-hero__sub">The page you're looking for may have been moved, renamed, or is no longer available. Let's get you back to solid ground.</p>
+      <div class="nf-actions">
+        <a class="btn" href="/index.html">Back to Home <span class="ar">→</span></a>
+        <a class="btn btn--ghost" href="/index.html#products">Explore Products</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ QUICK LINKS ══════════════ -->
+<section class="sec">
+  <div class="wrap">
+    <div class="nf-links">
+      <p class="eyebrow" style="justify-content:center">Or Go Straight To A Product</p>
+      <h2 class="h-lg">A Portfolio Built for Global Markets</h2>
+      <div class="chips" style="justify-content:center">
+        <a class="chip" href="/products/potatoes.html">Potatoes</a>
+        <a class="chip" href="/products/citrus.html">Citrus</a>
+        <a class="chip" href="/products/grapes.html">Table Grapes</a>
+        <a class="chip" href="/products/raisins.html">Raisins</a>
+        <a class="chip" href="/products/dates.html">Medjool Dates</a>
+        <a class="chip" href="/products/olive-oil.html">Olive Oil</a>
+        <a class="chip" href="/products/table-olives.html">Table Olives</a>
+      </div>
+      <p class="nf-note">Still stuck? Email <a href="mailto:export.sales@dakahlia.com">export.sales@dakahlia.com</a> and our team will help you find what you need.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!--#include partials/footer.html-->
+<script src="/assets/js/site.js" defer></script>
+</body>
+</html>

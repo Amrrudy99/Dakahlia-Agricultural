@@ -1,0 +1,479 @@
+/* ════════════════════════════════════════════════════════════
+   THEME FINAL — original navy/green/sand palette (Cormorant),
+   flat "no-boxes" editorial (from redesign.css) + all the visual
+   & motion upgrades. Loaded LAST.
+   ════════════════════════════════════════════════════════════ */
+
+/* ── Type ──────────────────────────────────────────────────── */
+.h-xl,.hero__title,.p-hero__title{letter-spacing:-.02em}
+.lead{color:#3A3A36}
+
+/* ── Small accent line on section heads (was a chapter numeral) ── */
+.sec-head{position:relative}
+.sec-head::before{content:"";display:block;width:34px;height:2px;
+  background:var(--green-600);margin-bottom:20px}
+.sec--dark .sec-head::before{background:var(--green)}
+.sec-head .h-lg{max-width:20ch}
+
+/* ── Pull quotes → large editorial statement ───────────────── */
+.quote{border:0;padding:0;margin:32px 0}
+.quote q{quotes:none;font-family:var(--f-display);font-style:italic;font-weight:300;
+  font-size:clamp(1.8rem,3vw,2.7rem);line-height:1.22;color:var(--navy);display:block}
+.quote q::before{content:"";display:block;width:40px;height:2px;background:var(--green);margin-bottom:22px}
+.quote cite{font-family:var(--f-body);font-weight:600;letter-spacing:.14em;color:var(--steel)}
+
+/* ── Stats "measure" ruler band (dark navy section) ────────── */
+.stats__grid{position:relative;padding-top:22px;counter-reset:st}
+.stats__grid::before{content:"";position:absolute;top:0;inset-inline:0;height:14px;pointer-events:none;
+  background-image:repeating-linear-gradient(90deg,rgba(255,255,255,.16) 0 1px,transparent 1px 44px)}
+.stat__n{position:relative;display:inline-block}
+.stat__n::after{content:"";position:absolute;left:0;bottom:-10px;width:34px;height:2px;background:var(--green)}
+
+/* ── Certification index (QualityPage .certdex, on dark) ───── */
+.certdex{margin-top:clamp(36px,4vw,60px);display:grid;grid-template-columns:1fr;border-top:1px solid var(--line-dark)}
+@media(min-width:760px){.certdex{grid-template-columns:1fr 1fr;column-gap:clamp(40px,5vw,80px)}}
+.certrow{display:flex;align-items:baseline;gap:16px;padding:18px 0;border-bottom:1px solid var(--line-dark);
+  transition:padding-inline-start .35s var(--ease),background .35s var(--ease)}
+.certrow:hover{padding-inline-start:12px;background:rgba(255,255,255,.04)}
+.certrow__no{display:inline-block;width:26px;height:2px;background:var(--sand);min-width:26px}
+.certrow__name{font-family:var(--f-display);font-weight:500;font-size:clamp(1.1rem,1.6vw,1.5rem);flex:1;transition:color .3s}
+.certrow:hover .certrow__name{color:var(--sand)}
+
+/* ── Marquee ticker ────────────────────────────────────────── */
+.marquee{overflow:hidden;background:linear-gradient(135deg,var(--navy-950) 0%,var(--navy) 55%,var(--green) 100%);padding-block:clamp(22px,3vw,34px)}
+.marquee--alt{background:linear-gradient(135deg,var(--navy-950) 0%,var(--navy) 55%,var(--green) 100%)}
+.marquee__track{display:flex;width:max-content;white-space:nowrap;animation:marquee 34s linear infinite}
+.marquee--alt .marquee__track{animation-duration:40s}
+.marquee:hover .marquee__track{animation-play-state:paused}
+.marquee__set{display:flex;align-items:baseline}
+.marquee__item{
+  position:relative;display:inline-flex;align-items:baseline;
+  font-family:"Space Grotesk",var(--f-body),sans-serif;font-style:normal;font-weight:600;
+  font-size:clamp(1.15rem,2.1vw,1.8rem);line-height:1;letter-spacing:.01em;
+  background-image:linear-gradient(100deg,
+    rgba(255,255,255,.55) 0%,rgba(255,255,255,.55) 42%,
+    #fff 50%,
+    rgba(255,255,255,.55) 58%,rgba(255,255,255,.55) 100%);
+  background-size:260% 100%;background-position:200% 0;
+  color:transparent;-webkit-background-clip:text;background-clip:text;
+  animation:marqueeShimmer 3.4s ease-in-out infinite;
+}
+.marquee__set:nth-child(2) .marquee__item{animation-delay:-1.7s}
+.marquee__item:nth-child(2n){animation-delay:.5s}
+.marquee__item:nth-child(3n){animation-delay:1.1s}
+.marquee--alt .marquee__item{
+  background-image:linear-gradient(100deg,
+    rgba(238,237,140,.55) 0%,rgba(238,237,140,.55) 42%,
+    var(--sand-200) 50%,
+    rgba(238,237,140,.55) 58%,rgba(238,237,140,.55) 100%);
+  background-size:260% 100%;background-position:200% 0;
+}
+.marquee__sep{
+  display:inline-block;margin-inline:clamp(16px,2.4vw,28px);
+  width:5px;height:5px;border-radius:50%;background:var(--green);
+  align-self:center;animation:marqueeDotPulse 2.2s ease-in-out infinite;
+  font-size:0;
+}
+.marquee--alt .marquee__sep{background:var(--sand)}
+@keyframes marquee{to{transform:translateX(-25%)}}
+@keyframes marqueeShimmer{to{background-position:-60% 0}}
+@keyframes marqueeDotPulse{0%,100%{opacity:.4;transform:scale(1)}50%{opacity:1;transform:scale(1.6)}}
+@media(prefers-reduced-motion:reduce){.marquee__item,.marquee__sep{animation:none}}
+
+/* ── Full-bleed parallax quote band ────────────────────────── */
+.fbband{position:relative;min-height:clamp(52vh,64vh,640px);display:flex;align-items:center;overflow:hidden}
+.fbband__bg{position:absolute;inset:0;background-size:cover;background-position:center;background-attachment:fixed;transform:scale(1.02)}
+.fbband::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(14,26,56,.66),rgba(14,26,56,.72))}
+.fbband__in{position:relative;z-index:2;text-align:center;max-width:920px;margin-inline:auto;color:#fff}
+.fbband__q{font-family:var(--f-display);font-style:italic;font-weight:300;font-size:clamp(2rem,4.4vw,3.8rem);line-height:1.18;margin-top:22px}
+@media(max-width:768px){.fbband__bg{background-attachment:scroll}}
+
+/* ── Brands teaser → full-width divided band ───────────────── */
+#brands .logostrip{width:100%;justify-content:stretch;gap:0;border-block:1px solid var(--line)}
+#brands .logostrip a{flex:1;display:flex;align-items:center;justify-content:center;padding:clamp(40px,5vw,68px) 16px;
+  border-inline-start:1px solid var(--line);transition:background .35s var(--ease)}
+#brands .logostrip a:first-child{border-inline-start:0}
+#brands .logostrip a:hover{background:rgba(4,121,62,.08)}
+#brands .logostrip img{height:clamp(80px,9vw,128px);width:auto;max-width:88%;object-fit:contain;opacity:.85;transition:opacity .3s}
+#brands .logostrip a:hover img{opacity:1}
+
+/* certification logo strip (home teaser) → divided band */
+.certstrip{gap:0;border-block:1px solid rgba(255,255,255,.12);width:100%}
+.certstrip img{box-sizing:content-box;padding:clamp(18px,2.4vw,30px) clamp(20px,3vw,44px);border-inline-start:1px solid rgba(255,255,255,.12)}
+.certstrip img:first-child{border-inline-start:0}
+
+/* ── Imagery framing + hover zoom ──────────────────────────── */
+.frow__media,.spec__media{overflow:hidden}
+.frow__media img,.spec__media img,#story img,.grid2 img{transition:transform 1.1s var(--ease)}
+.frow__media:hover img,.spec__media:hover img{transform:scale(1.05)}
+.prodgrid--mosaic .pcard{overflow:hidden}
+.prodgrid--mosaic .pcard:hover img{transform:scale(1.07)}
+.prodgrid--mosaic .pcard__body{transition:transform .5s var(--ease)}
+.prodgrid--mosaic .pcard:hover .pcard__body{transform:translateY(-6px)}
+
+/* ── Motion: hero cinematic + reveals ──────────────────────── */
+@keyframes kenburns{from{transform:scale(1)}to{transform:scale(1.09)}}
+.hero__media img{animation:kenburns 20s ease-out both}
+@keyframes riseIn{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.hero__title,.hero__sub,.hero__actions,.hero__chips{animation:riseIn .9s var(--ease) both}
+.hero__sub{animation-delay:.12s}.hero__actions{animation-delay:.22s}.hero__chips{animation-delay:.32s}
+.rv{opacity:0;transform:translateY(34px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.rv.is-in{opacity:1;transform:none}
+
+/* row + tile hovers */
+.tile:hover .h-sm,.hl:hover .hl__t{color:var(--green-600);transition:color .3s}
+
+@media(prefers-reduced-motion:reduce){
+  .hero__media img,.marquee__track,.hero__title,.hero__sub,.hero__actions,.hero__chips{animation:none}
+  .rv{opacity:1;transform:none}
+  .fbband__bg{background-attachment:scroll}
+}
+
+/* ── Group "by the numbers" stat ledger (About, dark section) ─ */
+.scaleband{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line-dark);
+  border:1px solid var(--line-dark);margin-top:clamp(28px,4vw,48px)}
+@media(min-width:820px){.scaleband{grid-template-columns:repeat(4,1fr)}}
+.scalestat{background:var(--navy-950);padding:clamp(30px,3.4vw,48px) clamp(20px,2.4vw,32px);position:relative}
+.scalestat__v{font-family:var(--f-display);font-weight:300;font-size:clamp(2.6rem,4.4vw,3.9rem);color:var(--sand);line-height:1}
+.scalestat__k{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#fff;margin-top:14px}
+.scalestat__s{font-size:13px;color:rgba(255,255,255,.6);margin-top:6px;line-height:1.5}
+
+/* ── Figma-inspired: hero pill tags + pill buttons ─────────── */
+.hero__tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px;max-width:44ch}
+.hero__tag{font-size:12px;font-weight:500;letter-spacing:.02em;color:#fff;
+  padding:9px 16px;border-radius:100px;border:1px solid rgba(255,255,255,.32);
+  background:rgba(255,255,255,.08);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);
+  transition:background .3s var(--ease),border-color .3s var(--ease)}
+.hero__tag:hover{background:var(--green);border-color:var(--green);color:#12240A}
+/* pill buttons (Figma style) */
+.btn{border-radius:100px}
+
+/* ── Figma-inspired: "Trusted by industry" band ────────────── */
+.trustband{background:linear-gradient(135deg,var(--navy-950) 0%,var(--navy) 55%,var(--green) 100%);color:#fff}
+.trustband__eyebrow{justify-content:center;color:var(--sand-200);margin-bottom:20px}
+.trustband .certstrip{justify-content:center;border-block:0;gap:clamp(16px,2.4vw,28px)}
+.trustband .certstrip img{border-inline-start:0;background:#fff;border-radius:10px;padding:10px 16px!important;
+  height:34px;box-shadow:0 6px 18px rgba(0,0,0,.18)}
+
+/* ── Figma-inspired: colored product feature card ──────────── */
+.featcard{display:grid;grid-template-columns:1fr;background:linear-gradient(135deg,var(--navy-950) 0%,var(--navy) 55%,var(--green) 100%);color:#fff;border-radius:24px;overflow:hidden;
+  margin-bottom:clamp(20px,2.4vw,34px);text-decoration:none;box-shadow:0 22px 54px rgba(14,26,56,.16)}
+@media(min-width:820px){.featcard{grid-template-columns:1.1fr .9fr}}
+.featcard__body{padding:clamp(30px,4vw,58px);display:flex;flex-direction:column;justify-content:center}
+.featcard__label{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--sand-200);font-weight:600;margin-bottom:16px}
+.featcard__t{font-family:var(--f-display);font-weight:400;font-size:clamp(2rem,3.4vw,3.1rem);line-height:1;margin-bottom:16px;color:#fff}
+.featcard__d{color:rgba(255,255,255,.82);max-width:50ch;line-height:1.65}
+.featcard__foot{display:flex;align-items:center;gap:26px;margin-top:30px;flex-wrap:wrap}
+.featcard__badge{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.26);border-radius:100px;padding:10px 20px;font-size:13px}
+.featcard__badge b{font-family:var(--f-display);font-size:1.35rem;color:var(--sand-200);margin-inline-end:5px}
+.featcard__cta{font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#fff;display:inline-flex;gap:8px;align-items:center;border-bottom:2px solid var(--green);padding-bottom:4px;transition:gap .3s}
+.featcard:hover .featcard__cta{gap:14px}
+.featcard__media{position:relative;overflow:hidden;min-height:280px}
+.featcard__media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease)}
+.featcard:hover .featcard__media img{transform:scale(1.05)}
+
+/* ── Figma-inspired: rounder, friendlier cards ─────────────── */
+.pcard,.ncard__media,.frow__media,.spec__media,#story img,.grid2 img{border-radius:20px!important}
+
+/* ════════════════════════════════════════════════════════════
+   PRODUCT SHOWCASE — plain single-stage slider. No boxed panel or
+   colored background; image + copy sit directly on the section,
+   only the accent (--pc) is used, on the stat number and active dot.
+   ════════════════════════════════════════════════════════════ */
+.showblock{position:relative;margin-top:clamp(36px,4vw,54px)}
+
+.showblock__inner{
+  position:relative;min-height:clamp(340px,42vw,440px);display:flex;flex-direction:column;
+  align-items:center;justify-content:center;text-align:center;
+  padding-inline:clamp(48px,7vw,84px);gap:clamp(20px,3vw,32px);
+}
+@media(min-width:820px){.showblock__inner{flex-direction:row;justify-content:space-between;gap:clamp(24px,4vw,56px)}}
+
+.showblock__art{display:flex;align-items:center;justify-content:center;flex:1;min-width:0}
+.showblock__art img{
+  width:100%;max-width:300px;max-height:260px;object-fit:contain;
+  filter:drop-shadow(0 20px 26px rgba(20,15,8,.16));
+  animation:showArtIn .6s var(--ease) both;
+}
+
+.showblock__body{
+  color:var(--navy);flex:1;max-width:440px;animation:showBodyIn .6s var(--ease) .06s both;
+  display:flex;flex-direction:column;align-items:center;text-align:center;gap:14px;
+}
+.showblock__index{font-family:var(--f-display);font-style:italic;font-size:13px;
+  color:var(--steel);letter-spacing:.04em;direction:ltr}
+.showblock__stage{font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--pc);transition:color .5s var(--ease)}
+.showblock__name{font-family:"Sora",var(--f-display),sans-serif;font-weight:700;
+  font-size:clamp(2rem,3.4vw,3rem);line-height:1.04;color:var(--pc);margin:0;transition:color .5s var(--ease)}
+.showblock__stat{display:flex;flex-direction:column;align-items:center;line-height:1.2}
+.showblock__stat b{font-family:"Sora",var(--f-display),sans-serif;font-weight:700;font-size:1.7rem;color:var(--pc);transition:color .5s var(--ease)}
+.showblock__stat span{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--steel)}
+.showblock__go{
+  margin-top:8px;display:inline-flex;align-items:center;gap:9px;
+  font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--pc);
+  border-bottom:1px solid var(--pc);padding-bottom:6px;opacity:.9;
+  transition:gap .3s var(--ease),color .5s var(--ease),border-color .5s var(--ease),opacity .3s var(--ease)
+}
+.showblock__go:hover{gap:14px;opacity:1}
+
+@keyframes showArtIn{from{opacity:0;transform:scale(.9)}to{opacity:1;transform:none}}
+@keyframes showBodyIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+
+/* prev/next circular buttons, centred over the content edges */
+.showblock__arrow{
+  position:absolute;top:50%;transform:translateY(-50%);z-index:5;
+  width:52px;height:52px;border-radius:50%;border:1px solid var(--line);cursor:pointer;
+  background:#fff;color:var(--navy);display:flex;align-items:center;justify-content:center;
+  box-shadow:0 10px 26px rgba(20,30,60,.1);
+  transition:background .3s var(--ease),color .3s var(--ease),transform .3s var(--ease),box-shadow .3s var(--ease);
+}
+.showblock__arrow svg{width:20px;height:20px}
+.showblock__arrow:hover{background:var(--navy);color:#fff;transform:translateY(-50%) scale(1.08);box-shadow:0 16px 32px rgba(14,26,56,.2)}
+.showblock__arrow--prev{inset-inline-start:0}
+.showblock__arrow--next{inset-inline-end:0}
+
+/* dot navigation, coloured per product */
+.showcase__dots{display:flex;align-items:center;justify-content:center;gap:9px;margin-top:24px}
+.showcase__dot{width:8px;height:8px;border-radius:50%;border:0;padding:0;cursor:pointer;
+  background:var(--line);transition:background .35s var(--ease),transform .35s var(--ease),width .35s var(--ease)}
+.showcase__dot.is-active{background:var(--pc);width:26px;border-radius:5px}
+
+@media(prefers-reduced-motion:reduce){
+  .showblock__art img,.showblock__body{transition:none;animation:none}
+}
+
+/* ── Unified flowing background ───────────────────────────────
+   All dark-family bands share ONE fixed gradient anchored to the
+   viewport, instead of each section restarting its own gradient —
+   so the colour reads as a single continuous surface with no seam
+   at section boundaries, rather than stacked separate blocks. */
+.sec--dark,.sec--forest,.contact,.stats,.marquee,.marquee--alt,.trustband,.ftr{
+  background-image:linear-gradient(180deg,var(--navy-950) 0%,var(--navy) 45%,var(--green) 100%);
+  background-attachment:fixed;
+  background-size:100vw 100vh;
+  background-position:center top;
+}
+
+/* ── Export reach map (Contact page) — real rotating globe ─────── */
+.exportmap__stage{display:grid;gap:clamp(24px,4vw,48px);margin-top:clamp(36px,4vw,56px)}
+@media(min-width:860px){.exportmap__stage{grid-template-columns:1.3fr 1fr;align-items:center}}
+.exportmap__hint{margin-top:14px;font-size:12.5px;letter-spacing:.04em;color:rgba(255,255,255,.5)}
+.exportmap__globewrap{display:flex;justify-content:center}
+.globe__wrap{position:relative;width:100%;max-width:480px}
+.globe__svg{width:100%;height:auto;overflow:visible;display:block;cursor:grab;touch-action:none;user-select:none}
+.globe__wrap.is-dragging .globe__svg{cursor:grabbing}
+.globe__sphere{fill:#0A1A12;stroke:rgba(255,255,255,.18);stroke-width:1;transition:fill .4s var(--ease)}
+.globe__grat{stroke:rgba(255,255,255,.10);stroke-width:.6}
+.globe__land{fill:var(--green-600);stroke:rgba(255,255,255,.22);stroke-width:.4}
+.globe__egypt{fill:var(--sand);stroke:#fff;stroke-width:.6;cursor:pointer;transition:fill .25s var(--ease)}
+.globe__egypt:hover,.globe__egypt:focus-visible{fill:#fff}
+.globe__shade{pointer-events:none}
+
+/* the "draw-in" stroke — pathLength=1 lets stroke-dashoffset act as 0–100% */
+.globe__route--draw{stroke:var(--sand);stroke-width:1.3;opacity:0;
+  stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1.1s var(--ease),opacity .3s var(--ease)}
+/* the continuous travelling pulse along the same arc, once drawn */
+.globe__route--flow{stroke:#fff;stroke-width:1.1;stroke-dasharray:1.5 10;opacity:0;
+  stroke-dashoffset:0;animation:exportdash 1.6s linear infinite;transition:opacity .4s var(--ease)}
+
+.globe__node{cursor:pointer;outline:none}
+.globe__node:focus{outline:none}
+.globe__egypt:focus{outline:none}
+.globe__node .globe__pulse{fill:none;stroke:#fff;stroke-width:1.1;opacity:0;transform-origin:center}
+.globe__node.is-visible .globe__pulse{animation:exportpulse 2.4s var(--ease) infinite;animation-delay:var(--d,0s)}
+.globe__node .globe__dot{fill:#fff;opacity:0;transition:opacity .3s var(--ease),transform .25s var(--ease);transform-origin:center}
+.globe__node.is-visible .globe__dot{opacity:1}
+.globe__node.is-hover .globe__dot{transform:scale(1.7);fill:var(--sand)}
+.globe__node .globe__hitarea{fill:transparent;stroke:none}
+.globe__node:focus-visible .globe__dot{outline:2px solid #fff;outline-offset:3px;border-radius:50%}
+
+/* draw the route in only once its destination node is visible */
+.globe__routes .globe__route--draw.is-visible{stroke-dashoffset:0}
+.globe__routes .globe__route--flow.is-visible{opacity:.85}
+
+@keyframes exportdash{to{stroke-dashoffset:-46}}
+@keyframes exportpulse{0%{transform:scale(.5);opacity:.85}80%{transform:scale(2.4);opacity:0}100%{opacity:0}}
+
+.globe__tip{position:absolute;transform:translate(-50%,calc(-100% - 16px));z-index:5;pointer-events:none;
+  background:rgba(10,26,18,.94);border:1px solid rgba(255,255,255,.16);border-radius:10px;
+  padding:12px 16px;min-width:150px;box-shadow:0 18px 40px rgba(0,0,0,.35);
+  animation:tipIn .2s var(--ease) both}
+.globe__tip-t{font-size:12.5px;font-weight:700;color:#fff;margin:0 0 6px}
+.globe__tip-k{font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--sand);margin:0 0 4px}
+.globe__tip-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:2px}
+.globe__tip-list li{font-size:12px;color:rgba(255,255,255,.82)}
+@keyframes tipIn{from{opacity:0;transform:translate(-50%,calc(-100% - 8px))}to{opacity:1;transform:translate(-50%,calc(-100% - 16px))}}
+
+.exportmap__legend{margin-top:clamp(18px,2vw,28px);display:grid;gap:12px}
+@media(min-width:860px){.exportmap__legend{margin-top:0}}
+.exportmap__legenditem{display:flex;align-items:center;gap:12px;font-size:13.5px;color:rgba(255,255,255,.78);
+  padding-block:8px;border-top:1px solid var(--line-dark)}
+.exportmap__legenditem--hub{border-top:0;font-weight:600;color:#fff}
+.exportmap__swatch{width:9px;height:9px;border-radius:50%;background:#fff;flex:none}
+.exportmap__swatch--hub{background:var(--sand)}
+@media(prefers-reduced-motion:reduce){
+  .globe__route--flow,.globe__node .globe__pulse{animation:none}
+  .globe__route--draw{transition:opacity .3s var(--ease)}
+}
+
+/* ── Portfolio / product spec sheet — visual photo-rail tabs ────
+   Each tab is a small round product photo + label instead of a
+   plain text pill, so the selector itself reads as a mini catalog.
+   Card-framed fact panel, catalog-style variety cards and refined
+   tags shared with every individual product page (.spec/.chip). */
+.tabs{display:flex;gap:clamp(6px,1vw,14px);margin-bottom:clamp(34px,4vw,52px);
+  max-width:100%;overflow-x:auto;padding-bottom:6px;
+  -webkit-mask-image:linear-gradient(90deg,#000 96%,transparent 100%);mask-image:linear-gradient(90deg,#000 96%,transparent 100%)}
+.tab{flex:none;display:flex;flex-direction:column;align-items:center;gap:8px;
+  padding:6px 4px 0;border:0!important;background:none!important;border-radius:0!important;
+  font-size:10.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--steel);
+  cursor:pointer;white-space:nowrap;transition:color .3s var(--ease)}
+.tab__thumb{width:clamp(52px,5.4vw,68px);height:clamp(52px,5.4vw,68px);border-radius:50%;
+  object-fit:cover;border:2px solid transparent;box-shadow:0 8px 18px rgba(20,30,60,.1);
+  transition:border-color .3s var(--ease),transform .3s var(--ease),box-shadow .3s var(--ease)}
+.tab:hover .tab__thumb{transform:translateY(-3px);box-shadow:0 14px 28px rgba(20,30,60,.16)}
+.tab:hover{color:var(--navy)}
+.tab[aria-selected="true"]{color:var(--navy)}
+.tab[aria-selected="true"] .tab__thumb{border-color:var(--green-600);box-shadow:0 14px 30px rgba(20,30,60,.18)}
+
+/* Switching between icon tabs slides the panel in horizontally instead
+   of a plain vertical fade — reinforces "icon slide" navigation. */
+.panel{animation:panelSlideIn .55s var(--ease)}
+@keyframes panelSlideIn{from{opacity:0;transform:translateX(24px)}to{opacity:1;transform:none}}
+html[dir="rtl"] .panel{animation-name:panelSlideInRtl}
+@keyframes panelSlideInRtl{from{opacity:0;transform:translateX(-24px)}to{opacity:1;transform:none}}
+
+/* Flat facts strip — no card, just hairline dividers (matches the
+   About page's editorial "no boxes" direction). */
+.spec__facts{display:grid;grid-template-columns:repeat(2,1fr);gap:0;
+  background:none;border:0;border-radius:0;overflow:visible;
+  margin:28px 0 34px;border-top:1px solid var(--line)}
+@media(min-width:560px){.spec__facts{grid-template-columns:repeat(4,1fr)}}
+.spec__facts .fact{background:none!important;border:0!important;box-shadow:none!important;padding:18px 18px 0 0!important;
+  border-top:0!important}
+.fact__k{color:var(--sand);font-weight:700}
+.fact__v{color:var(--navy);font-weight:600}
+
+/* Variety blocks — left accent bar instead of a boxed card */
+.varblock{border:0!important;border-inline-start:2px solid var(--line)!important;border-radius:0;
+  padding:4px 0 4px 20px!important;margin-top:22px!important;
+  transition:border-color .3s var(--ease)}
+.varblock:first-of-type{border-top:0!important;padding-top:4px!important;margin-top:26px!important}
+.varblock:hover{border-inline-start-color:var(--green-600)!important;box-shadow:none}
+.varblock__t{color:var(--navy);font-size:13px}
+
+.chip{border-radius:8px!important;border-color:var(--line)!important;background:var(--parchment)!important;
+  font-size:11.5px;font-weight:600;letter-spacing:.03em;color:var(--steel);
+  transition:border-color .25s var(--ease),color .25s var(--ease)}
+.chip:hover{border-color:var(--navy)!important;color:var(--navy)}
+
+.spec__media{border-radius:18px!important;
+  box-shadow:0 10px 20px rgba(20,30,60,.08),0 36px 80px -12px rgba(20,30,60,.28)}
+.spec__media img{transition:transform 1s var(--ease)}
+.spec__media:hover img{transform:scale(1.05)}
+
+/* ── Our Story page — trendier touches ──────────────────────────
+   Overlapping glass stat card on the photo pair, numbered value
+   tiles with hover lift, and a connected-line roadmap timeline
+   instead of a flat grid of cells. */
+.storymedia{position:relative;display:grid;gap:16px;grid-template-columns:1fr 1fr;align-items:start}
+.storymedia__a{grid-row:span 2;height:100%;object-fit:cover;border-radius:20px}
+.storymedia__b{border-radius:20px}
+.storymedia__stat{
+  position:absolute;left:16px;bottom:-22px;z-index:2;
+  background:rgba(255,255,255,.72);backdrop-filter:blur(16px) saturate(160%);-webkit-backdrop-filter:blur(16px) saturate(160%);
+  border:1px solid rgba(255,255,255,.6);border-radius:16px;
+  padding:18px 26px;box-shadow:0 20px 44px rgba(20,30,60,.16);
+}
+html[dir="rtl"] .storymedia__stat{left:auto;right:16px}
+.storymedia__v{font-family:var(--f-display);font-size:2.6rem;line-height:1;color:var(--navy)}
+.storymedia__v span{font-size:.5em;color:var(--green-600)}
+.storymedia__k{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--steel);margin-top:6px}
+@media(max-width:640px){.storymedia{grid-template-columns:1fr}.storymedia__a{grid-row:auto}.storymedia__stat{position:static;margin-top:16px}}
+
+.valuetile{overflow:hidden;transition:transform .35s var(--ease)!important}
+.valuetile:hover{transform:translateY(-6px)!important}
+.valuetile__n{display:block;font-family:var(--f-display);font-style:italic;font-size:1.6rem;
+  color:var(--sand);opacity:.8;margin-bottom:8px}
+.valuetile__t{position:relative;transition:color .3s var(--ease)}
+.valuetile:hover .valuetile__t{color:var(--green-600)}
+
+.roadmap{list-style:none;margin:clamp(36px,5vw,56px) 0 0;padding:0;position:relative;
+  border-inline-start:2px solid var(--line-dark);display:grid;gap:clamp(28px,3.4vw,42px)}
+.rmile{position:relative;padding-inline-start:clamp(28px,3.4vw,40px)}
+.rmile__dot{position:absolute;inset-inline-start:-7px;top:4px;width:12px;height:12px;border-radius:50%;
+  background:var(--navy-950);border:2px solid var(--sand);box-shadow:0 0 0 4px var(--navy-950)}
+.rmile__year{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--sand);font-weight:600;margin-bottom:8px}
+.rmile__title{font-family:var(--f-display);font-weight:500;font-size:1.3rem;color:#fff;margin-bottom:8px;line-height:1.2}
+.rmile__desc{font-size:13.5px;line-height:1.6;color:rgba(255,255,255,.66);max-width:56ch}
+
+.teammedia{position:relative}
+.teammedia img{width:100%;height:100%;min-height:340px;object-fit:cover;border-radius:20px}
+.teammedia__stat{
+  position:absolute;right:20px;bottom:20px;
+  background:rgba(14,26,56,.55);backdrop-filter:blur(14px) saturate(160%);-webkit-backdrop-filter:blur(14px) saturate(160%);
+  border:1px solid rgba(255,255,255,.22);border-radius:16px;padding:16px 22px;
+}
+html[dir="rtl"] .teammedia__stat{right:auto;left:20px}
+.teammedia__v{font-family:var(--f-display);font-size:2.6rem;line-height:1;color:var(--sand)}
+.teammedia__v span{font-size:.5em}
+.teammedia__k{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.85);margin-top:6px}
+
+/* Vision/Mission — flat, no boxes: content sits directly on the section,
+   structured by a hairline top rule (same device as .tile/.varblock
+   elsewhere), with a hand-drawn line icon that reveals stroke-by-stroke
+   as each column scrolls into view. */
+.vmgrid{display:grid;gap:clamp(32px,4vw,56px);grid-template-columns:1fr}
+@media(min-width:820px){.vmgrid{grid-template-columns:1fr 1fr}}
+.vmcol{position:relative;border-top:1px solid var(--line);padding-top:clamp(26px,3vw,34px)}
+.vmcol__n{position:absolute;top:clamp(26px,3vw,34px);inset-inline-end:0;
+  display:block;width:22px;height:2px;background:var(--green-600)}
+.vmcol--b .vmcol__n{background:var(--sand)}
+
+/* One continuous wire spanning both columns: a drawn-once trace, plus a
+   slow, continuous dashed "current" flowing along the same path, looping
+   big through a badge over each column — the section's one signature
+   flourish, not a boxed icon tile. */
+.vmwire{position:relative;width:100%;margin-bottom:clamp(-10px,-1vw,4px)}
+.vmwire__svg{width:100%;height:auto;display:block;overflow:visible}
+.vmwire__trace{stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 2.6s var(--ease)}
+.rv.is-in .vmwire__trace{stroke-dashoffset:0}
+.vmwire__flow{stroke-dasharray:3 16;opacity:0;stroke-dashoffset:0}
+.rv.is-in .vmwire__flow{opacity:.85;animation:vmwireFlow 7s linear 2.6s infinite}
+@keyframes vmwireFlow{to{stroke-dashoffset:-380}}
+
+.vmwire__badge{
+  position:absolute;top:45.2%;transform:translate(-50%,-50%);
+  width:clamp(50px,5.6vw,64px);height:clamp(50px,5.6vw,64px);border-radius:50%;
+  background:#fff;box-shadow:0 10px 26px rgba(20,30,60,.16);
+  display:flex;align-items:center;justify-content:center;
+}
+.vmwire__badge--a{left:23.1%}
+.vmwire__badge--b{left:76.9%}
+html[dir="rtl"] .vmwire__badge--a{left:auto;right:23.1%;transform:translate(50%,-50%)}
+html[dir="rtl"] .vmwire__badge--b{left:auto;right:76.9%;transform:translate(50%,-50%)}
+.vmwire__mark{width:56%;height:56%}
+
+@media(max-width:640px){.vmwire{display:none}}
+
+@media(prefers-reduced-motion:reduce){
+  .vmwire__trace{transition:none;stroke-dashoffset:0}
+  .vmwire__flow{animation:none;opacity:0}
+}
+
+/* CTA band — soft ambient glow behind the heading */
+.ctaglow{position:relative;isolation:isolate}
+.ctaglow::before{content:"";position:absolute;z-index:0;pointer-events:none;
+  width:min(680px,60%);aspect-ratio:1;border-radius:50%;filter:blur(60px);
+  top:50%;inset-inline-start:6%;transform:translateY(-50%);
+  background:radial-gradient(circle,rgba(95,163,61,.22),transparent 70%)}
+
+/* Our Values — flat flowing list, no boxes */
+.valuesrow{list-style:none;margin:16px 0 0;padding:0;display:flex;flex-wrap:wrap;
+  gap:clamp(20px,3vw,36px);border-top:1px solid var(--line);padding-top:22px}
+.valuesrow__item{display:flex;align-items:center;gap:10px;
+  font-family:var(--f-display);font-size:clamp(1.1rem,1.8vw,1.4rem);color:var(--navy)}
+.valuesrow__n{display:inline-block;width:16px;height:2px;background:var(--sand)}
+
+.pstep__n{display:block;width:30px;height:2px;background:var(--sand);opacity:.7;margin-bottom:18px}

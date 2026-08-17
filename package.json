@@ -1,0 +1,19 @@
+{
+  "name": "dakahlia-agriculture",
+  "version": "1.0.0",
+  "description": "Dakahlia Agricultural Development Website",
+  "scripts": {
+    "dev": "npm --prefix next-site run dev",
+    "build": "npm --prefix next-site run build",
+    "start": "npm --prefix next-site run start",
+    "dev:vite": "vite site",
+    "build:vite": "vite build site && cp -r site/assets/. site/dist/assets/",
+    "preview:vite": "vite preview site"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0"
+  },
+  "dependencies": {
+    "i18next": "^26.3.6"
+  }
+}

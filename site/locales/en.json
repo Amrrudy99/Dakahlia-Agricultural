@@ -1,0 +1,630 @@
+{
+  "meta": {
+    "lang": "en",
+    "dir": "ltr",
+    "langCode": "EN",
+    "langSwitchLabel": "عربي"
+  },
+  "nav": {
+    "story": "Our Story",
+    "products": "Products",
+    "brands": "Brands",
+    "quality": "Quality",
+    "sustainability": "Sustainability",
+    "contact": "Contact"
+  },
+  "header": {
+    "logoAlt": "Dakahlia Agricultural Development",
+    "homeAriaLabel": "Dakahlia Agricultural Development — home",
+    "searchLabel": "Search",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "partnerCta": "Partner With Us"
+  },
+  "footer": {
+    "tagline": "Integrated agriculture. Premium produce. Trusted worldwide. Cultivating, processing and exporting world-class Egyptian produce since 1999.",
+    "companyHeading": "Company",
+    "productsHeading": "Products",
+    "brandsHeading": "Brands",
+    "copyrightHtml": "© <time id=\"yr\">2026</time> Dakahlia Agricultural Development. All rights reserved.",
+    "established": "Egypt · Established 1999"
+  },
+  "common": {
+    "products": {
+      "potatoes": "Potatoes",
+      "citrus": "Citrus",
+      "grapes": "Table Grapes",
+      "raisins": "Raisins",
+      "dates": "Medjool Dates",
+      "oliveOil": "Olive Oil",
+      "tableOlives": "Table Olives"
+    },
+    "brands": {
+      "harvestMoon": "Harvest Moon",
+      "citrusRise": "Citrus Rise",
+      "fayruze": "Fayruze",
+      "desertGold": "Desert Gold",
+      "pickleTree": "Pickle Tree",
+      "cleosGarden": "Cleo's Garden"
+    }
+  },
+  "products": {
+    "potatoes": {
+      "pageTitle": "Potatoes Portfolio — Dakahlia Agricultural Development",
+      "pageDescription": "Detailed B2B specifications, varieties, packaging formats, and export seasons for Dakahlia premium Egyptian potatoes.",
+      "backLink": "Back to Portfolio",
+      "eyebrow": "Fresh Produce Portfolio",
+      "title": "Dakahlia Premium Potatoes",
+      "heading": "Our Potato Portfolio",
+      "lead": "Grown across approximately 5,000 feddans in both summer and winter cycles, Dakahlia potato production ensures reliable export supply programs for retail, wholesale, and food processing customers worldwide.",
+      "intro": "By using geographically diversified production sites, we mitigate climatic risk and extend our harvest window. From seed selection and field monitoring to packhouse grading and pre-shipment inspections, we enforce absolute quality control and maintain full traceability from field to destination.",
+      "specHeading": "Technical Specifications",
+      "specCaption": "B2B Standard Parameters",
+      "spec": {
+        "areaK": "Cultivation Area", "areaV": "~5,000 feddans (geographically diversified)",
+        "seasonK": "Export Season", "seasonV": "January – June",
+        "marketsK": "Markets Served", "marketsV": "European Union, United Kingdom, Russia, Asia, MENA region",
+        "labelK": "Private Label", "labelV": "Available across all packaging formats",
+        "complianceK": "Compliance", "complianceV": "GLOBALG.A.P., BRCGS, Fair Trade, and EU MRL regulations"
+      },
+      "varietiesHeading": "Available Varieties",
+      "salad": {
+        "title": "Premium Salad Potatoes",
+        "desc": "Characterized by smooth skin, shallow eyes, and firm texture. Ideal for baby potato programs and premium retail packs.",
+        "packagingLabel": "Packaging:", "packaging": "5 kg, 10 kg, and 25 kg bags."
+      },
+      "table": {
+        "title": "Table Potatoes",
+        "desc": "Reliable cooking performance, uniform sizing, and excellent shelf life. Selected for general culinary use.",
+        "packagingLabel": "Packaging:", "packaging": "5 kg and 10 kg retail packs, 25 kg wholesale bags, 1,250 kg jumbo bins."
+      },
+      "processing": {
+        "title": "Processing Potatoes",
+        "desc": "Specifically selected for the snack and frozen food industries. High dry matter and low reducing sugars ensure outstanding frying performance.",
+        "packagingLabel": "Packaging:", "packaging": "Supplied primarily in 1,250 kg jumbo bins."
+      },
+      "sidebar": {
+        "heading": "Procurement & Inquiries",
+        "desc": "Looking to establish a seasonal contract or request custom packaging formats? Get in touch with our export sales team.",
+        "requestQuote": "Request Quote",
+        "emailSales": "Email Sales",
+        "directContactLabel": "Direct contact:",
+        "certificationsLabel": "Certifications:"
+      }
+    },
+    "citrus": {
+      "pageTitle": "Citrus Portfolio — Dakahlia Agricultural Development",
+      "pageDescription": "Detailed B2B specifications, varieties, packaging formats, and export seasons for Dakahlia premium Egyptian citrus.",
+      "backLink": "Back to Portfolio",
+      "eyebrow": "Fresh Produce Portfolio",
+      "title": "Dakahlia Premium Citrus",
+      "heading": "Our Citrus Portfolio",
+      "lead": "Serving global retail, wholesale, food service, and industrial processing markets with 19 carefully selected commercial varieties of oranges, mandarins, and specialty citrus.",
+      "intro": "Grown under state-of-the-art farming systems and packed in geographically diversified facilities, our citrus program spans from September through May. Vertically integrated packhouse logistics ensure that the cold chain is maintained from harvest to arrival port, prolonging shelf life and protecting visual quality.",
+      "specHeading": "Technical Specifications",
+      "specCaption": "B2B Standard Parameters",
+      "spec": {
+        "seasonK": "Export Season", "seasonV": "September – May (extended window)",
+        "orangesK": "Oranges 26/27 Projection", "orangesV": "~14,200 MT (Metric Tons)",
+        "mandarinsK": "Mandarins 26/27 Projection", "mandarinsV": "~11,500 MT (Metric Tons)",
+        "labelK": "Private Label", "labelV": "Available on request (custom brands or client label)",
+        "marketsK": "Markets", "marketsV": "Europe, Russia, United Kingdom, Asia, Middle East, North America"
+      },
+      "varietiesHeading": "Available Varieties",
+      "oranges": {
+        "title": "Oranges",
+        "desc": "Premium oranges combining classic juice varieties like Valencia, mid-season Salustiana, and late-season seedless configurations to deliver outstanding sweet profiles and high juice yield.",
+        "chipMoro": "Moro (Blood)", "chipTarocco": "Tarocco (Blood)", "chipSanguinelli": "Sanguinelli (Blood)",
+        "packagingLabel": "Packaging:", "packaging": "5 kg, 10 kg, and 15 kg open-top cartons; 15 kg telescopic cartons; 600 kg bulk bins."
+      },
+      "mandarins": {
+        "title": "Mandarins &amp; Tangerines",
+        "desc": "Premium easy-peeling seedless mandarin varieties characterized by high brix levels, deep orange coloration, and firm skin for long transit capability.",
+        "packagingLabel": "Packaging:", "packaging": "Customized retail nets (1 kg, 2 kg), open-top cartons (10 kg), and client-specified formats."
+      },
+      "specialty": {
+        "title": "Specialty &amp; Acid Citrus",
+        "desc": "Providing customers with a broader seasonal offering of fresh grapefruit, traditional lemons, and aromatic specialty lime varieties.",
+        "chipRedGrapefruit": "Red Grapefruit", "chipPinkGrapefruit": "Pink Grapefruit", "chipEurekaLemon": "Eureka Lemon", "chipKaffirLemon": "Kaffir Lemon", "chipTahitiLime": "Tahiti Lime",
+        "packagingLabel": "Packaging:", "packaging": "Telescopic and open-top cartons, net bags, or bulk crates."
+      },
+      "sidebar": {
+        "heading": "Procurement & Inquiries",
+        "desc": "Interested in program partnerships for the upcoming citrus season? Contact our sales desk to align on variety allocations.",
+        "requestQuote": "Request Quote",
+        "emailSales": "Email Sales",
+        "directContactLabel": "Direct contact:",
+        "certificationsLabel": "Certifications:"
+      }
+    },
+    "grapes": {
+      "pageTitle": "Table Grapes Portfolio — Dakahlia Agricultural Development",
+      "pageDescription": "Detailed B2B specifications, varieties, packaging formats, and export seasons for Dakahlia premium table grapes.",
+      "backLink": "Back to Portfolio",
+      "eyebrow": "Fresh Produce Portfolio",
+      "title": "Dakahlia Table Grapes",
+      "heading": "Our Table Grape Portfolio",
+      "lead": "Grown across 738 feddans of premium vineyards, with expansion plans adding more than 100 feddans annually. Our table grape program supplies major retail and fresh markets across Europe, the UK, CIS, the Middle East, and Asia.",
+      "intro": "Dakahlia grapes are cultivated with precise canopy management, drip irrigation, and modern crop support technologies. Our export season spans from May through July, backed by fully certified cold chain packing facilities that keep the fruit in crisp, premium condition from vine to retail shelf.",
+      "specHeading": "Technical Specifications",
+      "specCaption": "B2B Standard Parameters",
+      "spec": {
+        "footprintK": "Vineyard Footprint", "footprintV": "738 feddans (expanding 100+ feddans/year)",
+        "seasonK": "Export Season", "seasonV": "May – July",
+        "marketsK": "Main Markets", "marketsV": "Europe, United Kingdom, CIS, Middle East, Asia",
+        "traceabilityK": "Traceability", "traceabilityV": "Full field-to-carton barcode tracking",
+        "certsK": "Certifications", "certsV": "BRCGS, GLOBALG.A.P., Fair Trade, SEDEX/SMETA, LEAF Marque"
+      },
+      "varietiesHeading": "Available Varieties",
+      "green": {"title": "Green Seedless Grapes", "desc": "Known for their crisp texture, balanced sweetness, and bright, uniform green coloration. Chosen for high-value retail programs.", "packagingLabel": "Packaging:", "packaging": "500 g – 2 kg retail bags or clamshell trays; 5 kg and 10 kg wholesale master cartons."},
+      "red": {"title": "Red Seedless Grapes", "desc": "Combining vibrant red skin color, satisfying crunch, and rich berry flavor profiles, with consistent quality maintained throughout the season.", "packagingLabel": "Packaging:", "packaging": "500 g – 2 kg retail bags or clamshell trays; 5 kg and 10 kg wholesale master cartons."},
+      "black": {"title": "Black Seedless Grapes", "desc": "Deep coloration, exceptional sweetness, and outstanding eating quality. Targeted at high-value export markets.", "packagingLabel": "Packaging:", "packaging": "500 g – 2 kg retail bags or clamshell trays; 5 kg and 10 kg wholesale master cartons."},
+      "sidebar": {
+        "heading": "Procurement & Inquiries",
+        "desc": "Seeking weekly grape shipments or custom-configured packaging? Connect with our export sales team to book a seasonal allocation.",
+        "requestQuote": "Request Quote",
+        "emailSales": "Email Sales",
+        "directContactLabel": "Direct contact:",
+        "certificationsLabel": "Certifications:"
+      }
+    },
+    "raisins": {
+      "pageTitle": "Sun-Dried Raisins Portfolio — Dakahlia Agricultural Development",
+      "pageDescription": "B2B physical parameters, size charts, quality factor tolerances, and packaging for Desert Gold sun-dried raisins.",
+      "backLink": "Back to Portfolio",
+      "eyebrow": "Processed Food Portfolio",
+      "title": "Desert Gold Sun-Dried Raisins",
+      "heading": "Desert Gold Raisins",
+      "lead": "For over two decades, our operations in the Minya region of Egypt have produced premium golden and dark seedless raisins. Minya's arid climate and abundant sunshine provide perfect conditions for grape cultivation and natural sun-drying.",
+      "intro": "Combining traditional open-air drying methods with clinical modern packhouse grading, color sorting, and metal detection, we guarantee excellent quality parameters that meet the requirements of international retail and food manufacturing markets.",
+      "specHeading": "Technical Specifications",
+      "specCaption": "B2B Standard Parameters",
+      "spec": {
+        "originK": "Origin", "originV": "Minya, Egypt",
+        "seasonK": "Export Season", "seasonV": "July – April",
+        "moistureK": "Moisture Range", "moistureV": "12% – 18% (controlled)",
+        "packagingK": "Packaging formats", "packagingV": "10 kg bulk master cartons; 200 g and 500 g stand-up doypacks",
+        "certsK": "Certifications", "certsV": "BRCGS, GLOBALG.A.P., ISO 22000, Halal, SEDEX/SMETA"
+      },
+      "sizeHeading": "Size Category Chart",
+      "sizeCol1": "Size Category", "sizeCol2": "Berry Count (Per Kg)",
+      "size": {
+        "jumboK": "Jumbo", "jumboV": "70 – 149 berries",
+        "largeK": "Large", "largeV": "120 – 200 berries",
+        "mediumK": "Medium", "mediumV": "220 – 320 berries",
+        "smallK": "Small", "smallV": "300 – 500 berries"
+      },
+      "varietiesHeading": "Available Raisin Varieties",
+      "goldenParadise": {"title": "Golden Paradise", "desc": "Super Thompson Seedless grapes processed to yield a light golden, glossy appearance. Very sweet flavor with jumbo berry size."},
+      "sultana": {"title": "Sultana", "desc": "H4 Seedless grapes combining a light golden color and balanced, mild sweetness. Available in bold and medium berry sizes."},
+      "goldenSavour": {"title": "Golden Savour", "desc": "Selected seedless grape varieties. Light golden, rich natural sugars, and jumbo berry size."},
+      "dov": {"title": "Dried-on-the-Vine (DOV)", "desc": "Super Thompson Seedless grapes dried directly on the vine. Develops a natural dark brownish-black color and deep, rich flavor profile. Jumbo berry size."},
+      "toleranceHeading": "Quality Tolerances & Parameters",
+      "toleranceLead": "Our physical parameters for Golden and DOV raisins strictly comply with B2B trading limits:",
+      "toleranceCol1": "Quality Factor", "toleranceCol2": "Choice Grade", "toleranceCol3": "Standard Grade", "toleranceCol4": "Industrial Grade",
+      "tolerance": {
+        "colorMinorK": "Color: Minor deviation", "colorMinor1": "Max 10%", "colorMinor2": "Max 25%",
+        "colorMajorK": "Color: Major deviation", "colorMajor1": "Max 2%", "colorMajor2": "Max 5%",
+        "immatureK": "Immature / Texture", "immature1": "Max 3%", "immature2": "Max 5%",
+        "moldK": "Mold limit", "mold1": "Max 2%", "mold2": "Max 3%", "mold3": "Max 4%",
+        "blemishesK": "Blemishes", "blemishes1": "Max 5%", "blemishes2": "Max 10%",
+        "damagedK": "Damaged berries", "damaged1": "Max 2%", "damaged2": "Max 10%", "damaged3": "Max 20%",
+        "sugaredK": "Sugared berries", "sugared1": "Max 6%", "sugared2": "Max 10%", "sugared3": "Max 15%",
+        "capStemsK": "Cap stems / kg", "capStems1": "Max 30", "capStems2": "Max 40", "capStems3": "Max 100",
+        "looseStalksK": "Loose stalks / 12.5 kg", "looseStalks1": "Max 1", "looseStalks2": "Max 2", "looseStalks3": "Max 4",
+        "embeddedStalksK": "Embedded stalks / 12.5 kg", "embeddedStalks1": "Max 3", "embeddedStalks2": "Max 4", "embeddedStalks3": "Max 6",
+        "seedTracesK": "Seed traces", "seedTraces1": "Max 5%", "seedTraces2": "Max 10%", "seedTraces3": "Max 20%",
+        "wholeSeedsK": "Whole seeds / objects", "wholeSeeds": "None"
+      },
+      "na": "*",
+      "sidebar": {
+        "heading": "Procurement & Inquiries",
+        "desc": "Requesting bulk shipments or custom doypack packing contracts? Contact our processed exports desk.",
+        "requestQuote": "Request Quote",
+        "emailSales": "Email Sales",
+        "directContactLabel": "Direct contact:",
+        "certificationsLabel": "Certifications:"
+      }
+    },
+    "dates": {
+      "pageTitle": "Medjool Dates Portfolio — Dakahlia Agricultural Development",
+      "pageDescription": "B2B specifications, size grades, quality standards, packaging formats, and nutrition data for Dakahlia premium Medjool dates.",
+      "backLink": "Back to Portfolio",
+      "eyebrow": "Processed Food Portfolio",
+      "title": "Premium Medjool Dates",
+      "heading": "Our Medjool Dates Portfolio",
+      "lead": "Prized for their naturally glossy skin, soft texture, and rich sweetness — and a natural source of fibre, antioxidants, vitamins, and essential minerals. Every batch moves through a controlled process of reception, disinfection, washing, sorting, packing, and final inspection, with full traceability by pallet.",
+      "intro": "Dakahlia Medjool dates are calibrated to meet the exacting standards of international retail, food service, and ingredient buyers. Private-label programmes are available across all pack formats, with container loading plans optimised for long-haul refrigerated logistics.",
+      "specHeading": "Technical Specifications",
+      "specCaption": "B2B Standard Parameters",
+      "spec": {
+        "sizeK": "Size Grades", "sizeV": "Super Jumbo · Jumbo · Large · Medium · Small",
+        "moistureK": "Moisture", "moistureV": "19% – 21%",
+        "waterActivityK": "Water Activity", "waterActivityV": "0.70",
+        "shelfLifeK": "Shelf Life", "shelfLifeV": "Up to 24 months refrigerated",
+        "labelK": "Private Label", "labelV": "Available under Dakahlia brands or client label",
+        "certsK": "Certifications", "certsV": "BRCGS, ISO 22000, GLOBALG.A.P., Halal, SEDEX/SMETA"
+      },
+      "qualityHeading": "Quality Standard",
+      "qualityIntro": "Every shipment is inspected against strict physical and microbiological tolerances before release:",
+      "chipMould": "Visible mould — none",
+      "chipLiveInfestation": "Live infestation — none",
+      "chipDeadInfestation": "Dead infestation — none",
+      "chipForeignMaterial": "Foreign material — none",
+      "chipPuffySkin": "Puffy / broken skin — max 20%",
+      "packagingHeadingHtml": "Packaging &amp; Container Loading",
+      "packagingIntro": "Retail and bulk formats available under our own brands or private label:",
+      "chip250g": "250 g", "chip500g": "500 g", "chip1kg": "1 kg", "chip5kg": "5 kg",
+      "loadingLabel": "Container loading:",
+      "loadingText": "5 kg × 4,000 cartons — 20 t / container · 1 kg / 500 g / 250 g × 1,800 master cartons (8 kg) — 14.4 t / container",
+      "nutritionHeading": "Nutrition · per 100 g",
+      "nutrientCol": "Nutrient", "valueCol": "Value",
+      "nutrition": {
+        "energyK": "Energy", "energyV": "133 kcal",
+        "carbsK": "Carbohydrates", "carbsV": "36 g",
+        "fibreK": "Fibre", "fibreV": "3.2 g",
+        "proteinK": "Protein", "proteinV": "0.8 g",
+        "sugarK": "Sugar", "sugarV": "32 g",
+        "fatK": "Fat", "fatV": "0 g",
+        "copperK": "Copper", "copperV": "19% DV",
+        "potassiumK": "Potassium", "potassiumV": "7% DV",
+        "b6K": "Vitamin B6", "b6V": "7% DV",
+        "magnesiumK": "Magnesium", "magnesiumV": "6% DV"
+      },
+      "sidebar": {
+        "heading": "Procurement & Inquiries",
+        "desc": "Planning a seasonal Medjool programme or custom pack configuration? Contact our processed exports desk.",
+        "requestQuote": "Request Quote",
+        "emailSales": "Email Sales",
+        "directContactLabel": "Direct contact:",
+        "certificationsLabel": "Certifications:"
+      }
+    },
+    "oliveOil": {
+      "pageTitle": "Olive Oil Portfolio — Dakahlia Agricultural Development",
+      "pageDescription": "Extra virgin and virgin olive oil specifications, varieties, packaging formats, and export availability from Dakahlia farms in Minya, Egypt.",
+      "backLink": "Back to Portfolio",
+      "eyebrow": "Processed Food Portfolio · Cleo's Garden",
+      "title": "Egyptian Olive Oil",
+      "heading": "Our Olive Oil Portfolio",
+      "lead": "Produced from olives grown on our farms in Minya, nourished by the Egyptian sun and irrigated by deep underground aquifers. Crafted exclusively through mechanical extraction and cold pressing, then bottled in dark glass under controlled conditions — a balanced profile with notes of fresh olives, delicate pepperiness, and a subtle almond finish.",
+      "intro": "From hand-harvested fruit to final bottling, every stage is managed under ISO 22000 and GLOBALG.A.P. protocols. We supply retail, food service, and bulk ingredient buyers across Europe, the Middle East, and Asia with both extra virgin and virgin grades.",
+      "specHeading": "Technical Specifications",
+      "specCaption": "B2B Standard Parameters",
+      "spec": {
+        "varietiesK": "Varieties", "varietiesV": "Coratina & Koroneiki",
+        "originK": "Origin", "originV": "Minya, Egypt",
+        "availabilityK": "Availability", "availabilityV": "December – August",
+        "extractionK": "Extraction Method", "extractionV": "Hand-harvested, mechanical cold-pressing",
+        "standardsK": "Standards", "standardsV": "ISO 22000 · GLOBALG.A.P.",
+        "labelK": "Private Label", "labelV": "Available under Cleo's Garden or client brand"
+      },
+      "gradesHeading": "Available Grades",
+      "extraVirgin": {"title": "Extra Virgin Olive Oil", "desc": "From the finest hand-picked olives, with acidity of no more than 0.8%. Fruity notes of green and ripe olives complemented by fresh herbal aromas and a pleasantly peppery finish."},
+      "virgin": {"title": "Virgin Olive Oil", "desc": "A milder olive character while maintaining the authentic taste and aroma of freshly pressed olives. Free acidity does not exceed 2.0%."},
+      "packagingHeading": "Packaging Formats",
+      "chipRetailBottles": "Retail bottles", "chipIbc": "1,000 L IBC tanks", "chipFlexitank": "20,000 L flexitanks", "chipCustom": "Custom formats on request",
+      "storageLabel": "Storage:",
+      "storageText": "Dark glass or food-grade bulk containers under controlled temperature. Full lot traceability from harvest to shipment.",
+      "sidebar": {
+        "heading": "Procurement & Inquiries",
+        "desc": "Seeking retail bottling programmes or bulk flexitank shipments? Contact our processed exports desk.",
+        "requestQuote": "Request Quote",
+        "emailSales": "Email Sales",
+        "directContactLabel": "Direct contact:",
+        "certificationsLabel": "Certifications:"
+      }
+    },
+    "tableOlives": {
+      "pageTitle": "Table Olives Portfolio — Dakahlia Agricultural Development",
+      "pageDescription": "Pickle Tree table olive varieties, curing methods, preparations, and bulk packaging specifications from Dakahlia farms in Egypt.",
+      "backLink": "Back to Portfolio",
+      "eyebrow": "Processed Food Portfolio · Pickle Tree",
+      "title": "Pickle Tree Table Olives",
+      "heading": "Our Table Olive Portfolio",
+      "lead": "A carefully selected range of premium table olives, produced from olives grown on our own farms and handled with care from harvest through packing — each variety chosen for its distinctive taste, texture, and suitability for international markets.",
+      "intro": "Under the Pickle Tree brand, we supply food manufacturers, food service operators, and retail packers across Europe, the Middle East, and Asia with bulk-cured olives in a range of preparations and curing styles.",
+      "specHeading": "Technical Specifications",
+      "specCaption": "B2B Standard Parameters",
+      "spec": {
+        "packagingK": "Packaging", "packagingV": "150 kg drums · up to 84 per 40 ft container",
+        "labelK": "Private Label", "labelV": "Available under Pickle Tree or client brand",
+        "certsK": "Certifications", "certsV": "BRCGS, ISO 22000, GLOBALG.A.P., Halal, SEDEX/SMETA"
+      },
+      "varietiesHeadingHtml": "Available Varieties &amp; Seasons",
+      "varietyCol": "Variety", "seasonCol": "Season",
+      "varieties": {
+        "egiziK": "Egizi", "egiziV": "October – May",
+        "manzanilloK": "Manzanillo", "manzanilloV": "November – May",
+        "picualK": "Picual", "picualV": "December – May"
+      },
+      "curingHeading": "Curing Methods",
+      "chipSaltCuring": "Traditional salt curing", "chipBrineCuring": "Brine curing", "chipSpanishStyle": "Spanish style",
+      "curingDesc": "Each curing method is calibrated to deliver the flavour profile and shelf stability required by the destination market and end-use application.",
+      "prepHeading": "Preparations",
+      "chipWhole": "Whole", "chipPitted": "Pitted", "chipSliced": "Sliced",
+      "applicationsLabel": "Applications:",
+      "applicationsText": "Retail repacking, food service, pizza and ready-meal manufacturing, antipasti and deli programmes.",
+      "sidebar": {
+        "heading": "Procurement & Inquiries",
+        "desc": "Planning bulk drum shipments or custom curing specifications? Contact our processed exports desk.",
+        "requestQuote": "Request Quote",
+        "emailSales": "Email Sales",
+        "directContactLabel": "Direct contact:",
+        "certificationsLabel": "Certifications:"
+      }
+    }
+  },
+  "notFound": {
+    "pageTitle": "Page Not Found — Dakahlia Agricultural Development",
+    "pageDescription": "The page you're looking for isn't available. Return to Dakahlia Agricultural Development to explore our products, story and certifications.",
+    "eyebrow": "Error 404",
+    "title": "This page has been harvested elsewhere.",
+    "lead": "The page you're looking for may have been moved, renamed, or is no longer available. Let's get you back to solid ground.",
+    "backHome": "Back to Home",
+    "exploreProducts": "Explore Products",
+    "quickLinksEyebrow": "Or Go Straight To A Product",
+    "quickLinksHeading": "A Portfolio Built for Global Markets",
+    "note": "Still stuck? Email <a href=\"mailto:export.sales@dakahlia.com\">export.sales@dakahlia.com</a> and our team will help you find what you need."
+  },
+  "about": {
+    "pageTitle": "Our Story — Dakahlia Agricultural Development",
+    "pageDescription": "From a 750-feddan family farm to 20,000+ feddans under cultivation — the story of Dakahlia Agricultural Development, our vision, and our values.",
+    "backLink": "Back to Home",
+    "eyebrow": "About Us",
+    "title": "Formed by a farming family, built for global markets",
+    "lead": "Twenty-five years of hands-on agriculture, grown into a vertically integrated exporter trusted across five continents.",
+    "storyEyebrow": "Our Story",
+    "storyHeading": "A single purpose, pursued for 25 years",
+    "storyP1": "Long before Dakahlia Agricultural Development was established, the journey began with the Al Anani family's passion for agriculture and the management of nearly 750 feddans of farmland. Through years of hands-on experience, they developed a clear understanding that successful agriculture goes beyond growing crops — it is about delivering consistent quality, maintaining continuous availability, and meeting the evolving demands of international markets.",
+    "storyP2Html": "Built on that foundation, the company was established in <strong>1999</strong> with a single purpose: to produce high-quality agricultural products while ensuring a dependable supply for global markets.",
+    "quote": "Quality begins long before harvest.",
+    "quoteCite": "Dakahlia Agricultural Development",
+    "storyP3": "Today we manage more than 20,000 feddans, and our vertically integrated model brings farming, packhouses, cold-chain facilities, logistics and export operations into one system — ensuring uniform quality, full traceability and efficient supply chain management from field to destination.",
+    "storyP4": "That model now moves more than 80,000 tonnes a year through 3,000+ containers, reaching over 100 active clients across retail, wholesale, processing and HoReCa in more than 50 countries.",
+    "seePortfolio": "See the portfolio",
+    "clientsCaption": "Active clients across retail, wholesale, processing & HoReCa",
+    "visionEyebrow": "Vision & Values",
+    "visionHeading": "The globally preferred partner for premium Egyptian agriculture",
+    "visionLead": "Five principles guide every decision, from seed selection in the field to the final document in a shipment file.",
+    "values": {
+      "excellence": "Excellence", "excellenceDesc": "Uncompromising commitment to product quality and food safety.",
+      "sustainability": "Sustainability", "sustainabilityDesc": "Responsible stewardship of land, water and environment.",
+      "integrity": "Integrity", "integrityDesc": "Transparent and ethical business practices with all stakeholders.",
+      "innovation": "Innovation", "innovationDesc": "Embracing modern agricultural technologies for continuous improvement.",
+      "reliability": "Reliability", "reliabilityDesc": "Ensuring consistent supply and honouring our commitments."
+    },
+    "ctaEyebrow": "Partner With Us",
+    "ctaHeading": "Ready to build a long-term partnership?",
+    "ctaButton": "Get in Touch"
+  },
+  "contact": {
+    "pageTitle": "Contact Us — Dakahlia Agricultural Development",
+    "pageDescription": "Get in touch with Dakahlia's export sales team — tell us your volumes, packaging formats and target season, and we'll follow up directly.",
+    "backLink": "Back to Home",
+    "eyebrow": "Contact Us",
+    "title": "Ready to build a long-term partnership?",
+    "lead": "Have questions or are looking for a partnership? We're here to help.",
+    "form": {
+      "name": "Name", "namePlaceholder": "Your full name",
+      "company": "Company", "companyPlaceholder": "Company name",
+      "email": "Email", "emailPlaceholder": "you@company.com",
+      "country": "Country", "countryPlaceholder": "Destination market",
+      "productLabel": "Product Interest",
+      "selectPlaceholder": "Select a product…",
+      "optPotatoes": "Potatoes", "optCitrus": "Citrus", "optGrapes": "Table Grapes",
+      "optRaisins": "Raisins — Desert Gold", "optDates": "Medjool Dates",
+      "optOliveOil": "Olive Oil", "optTableOlives": "Table Olives — Pickle Tree",
+      "optPrivateLabel": "Private Label Programme", "optOther": "Multiple / Other",
+      "message": "Message", "messagePlaceholder": "Volumes, packaging formats, target season…",
+      "submit": "Send Enquiry"
+    },
+    "cinfo": {
+      "exportSalesLabel": "Export Sales",
+      "generalLabel": "General Enquiries",
+      "followLabel": "Follow",
+      "servingLabel": "Serving",
+      "servingText": "Retail · Wholesale · Food processing · HoReCa — across Europe, the UK, CIS, Russia, the Middle East, Asia and North America."
+    }
+  },
+  "quality": {
+    "pageTitle": "Quality & Certifications — Dakahlia Agricultural Development",
+    "pageDescription": "BRCGS, GLOBALG.A.P., ISO 22000, ISO 9001, SEDEX/SMETA, GRASP, Fair Trade, LEAF Marque, SPRING, Rainforest Alliance and Halal — certified at every stage, from field to shipment.",
+    "backLink": "Back to Home",
+    "eyebrow": "Quality & Food Safety",
+    "title": "Certified at every stage",
+    "lead": "Internationally recognised certifications across food safety, agricultural practice, ethical trade and environmental stewardship — plus full compliance with EU MRL regulations, Russian phytosanitary standards and Asian market requirements.",
+    "certsEyebrow": "Certifications",
+    "certsHeading": "A credential for every market we serve",
+    "euMrlCompliant": "EU MRL Compliant",
+    "processEyebrow": "Our Process",
+    "processHeading": "Three checkpoints, one uncompromising standard",
+    "processLead": "Every shipment moves through the same disciplined process, regardless of destination market or product line.",
+    "step1Title": "Field Inspections",
+    "step1Desc": "Dedicated teams of agronomists and quality inspectors oversee every stage from seed selection through field monitoring, with complete traceability maintained throughout.",
+    "step2TitleHtml": "Packhouse QC &amp; Laboratory Testing",
+    "step2Desc": "Grading, sizing and comprehensive physical, chemical and pesticide-residue analyses with internationally accredited laboratories in Egypt and Europe. An in-house laboratory is currently under development.",
+    "step3Title": "Pre-Shipment Verification",
+    "step3Desc": "Final inspection and documentation before every container, backed by geographically diversified production sites that extend harvest windows and protect the cold chain.",
+    "ctaEyebrow": "Need Documentation?",
+    "ctaHeading": "Request certificates and lab reports for your programme",
+    "ctaButton": "Contact Export Sales"
+  },
+  "sustainability": {
+    "pageTitle": "Sustainability — Dakahlia Agricultural Development",
+    "pageDescription": "High-efficiency drip irrigation, integrated pest management, community investment in Minya and cold-chain optimisation — farming for the long term.",
+    "backLink": "Back to Home",
+    "eyebrow": "Sustainability",
+    "title": "Farming for the long term",
+    "lead": "Sustainability is embedded in the way we farm, grow and build for the future — preserving water resources, maintaining soil fertility and protecting the surrounding ecosystem.",
+    "pillarsEyebrow": "Our Pillars",
+    "pillarsHeading": "Four commitments, measured every season",
+    "water": {"title": "Water Efficiency", "tag": "Drip", "desc": "High-efficiency drip irrigation across our cultivated area, drawing on deep underground aquifers."},
+    "ipm": {"title": "Integrated Pest Management", "tag": "IPM", "desc": "Programmes designed to minimise the use of crop-protection products across every crop."},
+    "community": {"title": "Community Investment", "tag": "Minya", "desc": "A school established in our Minya farming region, alongside employment that supports rural communities and agricultural families across Egypt."},
+    "coldChain": {"title": "Cold Chain Optimisation", "tag": "Logistics", "desc": "Optimised logistics that reduce our environmental footprint while protecting arrival quality."},
+    "supportedBy": "Supported by LEAF Marque, SPRING and the Rainforest Alliance.",
+    "ctaEyebrow": "Quality & Certifications",
+    "ctaHeading": "See the certifications behind these commitments",
+    "ctaButton": "View Certifications"
+  },
+  "brands": {
+    "pageTitle": "Our Brands — Dakahlia Agricultural Development",
+    "pageDescription": "Harvest Moon, Citrus Rise, Fayruze, Desert Gold, Pickle Tree, Cleo's Garden and Dakahlia Red — our family of brands, plus private label programmes.",
+    "backLink": "Back to Home",
+    "eyebrow": "Our Brands",
+    "title": "A family of brands for every market",
+    "lead": "Our portfolio is available under the Dakahlia name, our specialist brands, or as private-label solutions tailored to your specifications.",
+    "harvestMoon": {"cap": "Citrus & Oranges", "desc": "Premium Valencia, Navel and specialty oranges grown for retail programmes that demand consistent colour, taste and shelf life.", "link": "View citrus range"},
+    "citrusRise": {"cap": "Citrus", "desc": "Our second citrus label, covering mandarins, grapefruit and specialty varieties for wholesale and food-service buyers.", "link": "View citrus range"},
+    "fayruze": {"cap": "Mixed Fresh Produce", "desc": "A flexible label spanning our broader fresh produce range for markets that source multiple crops under one supplier relationship.", "link": "View full portfolio"},
+    "desertGold": {"cap": "Sun-Dried Raisins & Dates", "desc": "Naturally sun-dried in Minya for over two decades — golden and dark raisins, plus premium Medjool dates.", "link": "View raisins range"},
+    "pickleTree": {"cap": "Table Olives", "desc": "Egizi, Manzanillo and Picual table olives, salt-cured, brine-cured or Spanish style — whole, pitted or sliced.", "link": "View table olives"},
+    "cleosGarden": {"cap": "Olive Oil", "desc": "Coratina and Koroneiki olives, hand-harvested and cold-pressed in Minya into extra virgin and virgin olive oil.", "link": "View olive oil"},
+    "dakahliaRed": {"cap": "Fresh Produce", "desc": "Our house label for potatoes and table grapes, carrying the same quality standard across every one of our farms.", "link": "View full portfolio"},
+    "privateLabel": {"cap": "Available Across All Lines", "title": "Private Label", "desc": "Custom packaging, branding and specification programmes are available across every product line, for retailers and distributors who need their own identity on shelf.", "link": "Discuss a programme"},
+    "exploreEyebrow": "Explore Further",
+    "exploreHeading": "See specifications, varieties and packaging by product",
+    "exploreButton": "View Product Portfolio"
+  },
+  "home": {
+    "pageTitle": "Dakahlia Agricultural Development — Premium Egyptian Produce",
+    "pageDescription": "Egypt's leading integrated agricultural producer and exporter. 20,000+ feddans, 80,000 tonnes and 3,000+ containers a year to 50+ countries across five continents.",
+    "hero": {
+      "titleHtml": "Growing premium Egyptian produce <span class=\"accent\">for the world.</span>",
+      "sub": "Integrated agriculture from seed to shipment. 20,000+ feddans under cultivation, 80,000 tonnes exported annually, one uncompromising standard.",
+      "exploreBtn": "Explore Products",
+      "storyBtn": "Our Story",
+      "scroll": "Scroll"
+    },
+    "stats": {
+      "containers": "Containers Exported Annually",
+      "countries": "Countries · Five Continents",
+      "feddans": "Feddans Under Cultivation",
+      "volume": "Total Annual Volume"
+    },
+    "story": {
+      "eyebrow": "Our Story",
+      "heading": "Formed by a farming family, built for global markets",
+      "lead": "Since 1999, the Al Anani family's 750-feddan farm has grown into a vertically integrated exporter of more than 20,000 feddans — bringing farming, packhouses, cold-chain and logistics into one system that serves 100+ clients in 50+ countries.",
+      "quote": "Quality begins long before harvest.",
+      "quoteCite": "Dakahlia Agricultural Development",
+      "readMore": "Read our full story",
+      "clientsCaption": "Active clients across retail, wholesale, processing & HoReCa"
+    },
+    "products": {
+      "eyebrow": "Our Products",
+      "heading": "A portfolio built for global markets",
+      "lead": "Fresh produce and processed foods, grown across northern and southern Egypt to extend harvest windows and mitigate climatic risk.",
+      "viewProduct": "View product",
+      "cards": {
+        "potatoes": { "title": "Potatoes", "meta": "Salad, table & processing varieties across ~5,000 feddans. Season January–June." },
+        "citrus": { "title": "Citrus", "meta": "19 commercial varieties — oranges, mandarins, grapefruit, lemons & limes. Season September–May." },
+        "grapes": { "title": "Table Grapes", "meta": "Green, red & black seedless across 738 feddans, expanding 100+ feddans a year. Season May–July." },
+        "redBlack": { "title": "Red & Black Seedless", "meta": "Flame, Sweet Celebration, Ruby Rush, Midnight Beauty, Sable and Melody." },
+        "raisins": { "title": "Sun-Dried Raisins", "meta": "Golden and dark raisins naturally sun-dried in Minya for over two decades. July–April." },
+        "dates": { "title": "Medjool Dates", "meta": "Super Jumbo to Small, 19–21% moisture, shelf life up to 24 months under refrigeration." },
+        "oliveOil": { "title": "Olive Oil", "meta": "Coratina & Koroneiki, hand-harvested and cold-pressed in Minya. December–August." },
+        "tableOlives": { "title": "Table Olives", "meta": "Egizi, Manzanillo & Picual — salt-cured, brine-cured or Spanish style. Whole, pitted or sliced." }
+      }
+    },
+    "portfolio": {
+      "eyebrow": "Portfolio Detail",
+      "heading": "Specifications, varieties and packaging",
+      "lead": "Every market has different requirements. From variety selection and packaging formats to quality specifications, we build programmes around your business.",
+      "fullSpecs": "Full Specifications & Details",
+      "tabs": {
+        "potatoes": "Potatoes", "citrus": "Citrus", "grapes": "Table Grapes", "raisins": "Raisins",
+        "dates": "Medjool Dates", "oliveoil": "Olive Oil", "olives": "Table Olives"
+      },
+      "labels": {
+        "season": "Season", "area": "Area", "markets": "Markets", "privateLabel": "Private Label",
+        "varieties": "Varieties", "orangesProj": "Oranges 26/27", "mandarinsProj": "Mandarins 26/27",
+        "vineyards": "Vineyards", "expansion": "Expansion", "moisture": "Moisture", "origin": "Origin",
+        "packaging": "Packaging", "sizes": "Sizes", "waterActivity": "Water Activity", "shelfLife": "Shelf Life",
+        "availability": "Availability", "method": "Method", "standards": "Standards"
+      },
+      "potatoes": {
+        "heading": "Our Potato Portfolio",
+        "intro": "Grown across approximately 5,000 feddans, our summer and winter crops ensure a reliable export season supplying customers across Europe, Russia, Asia and the MENA region.",
+        "seasonV": "January – June", "areaV": "~5,000 feddans", "marketsV": "Europe · Russia · Asia · MENA", "labelV": "Available",
+        "salad": { "title": "Premium Salad Potatoes", "desc": "Smooth skin, shallow eyes and firm texture — ideal for retail packs, baby potato programmes and premium food service. Available in 5 kg, 10 kg and 25 kg packs." },
+        "table": { "title": "Table Potatoes", "desc": "Reliable cooking performance, uniform sizing and dependable availability. 5 kg and 10 kg retail packs, 25 kg wholesale bags, 1,250 kg jumbo bins." },
+        "processing": { "title": "Processing Potatoes", "desc": "High dry matter and low reducing sugars for consistent frying performance. Supplied primarily in 1,250 kg jumbo bins." }
+      },
+      "citrus": {
+        "heading": "Our Citrus Portfolio",
+        "intro": "Nineteen carefully selected commercial varieties, grown to meet the quality, consistency and supply requirements of international markets, serving retail, wholesale, food service and processing customers worldwide.",
+        "seasonV": "September – May", "varietiesV": "19 commercial", "orangesV": "~14,200 MT projected", "mandarinsV": "~11,500 MT projected",
+        "oranges": { "title": "Oranges", "desc": "Built around premium Valencia varieties, complemented by Navels and specialty blood oranges for outstanding flavour and an extended supply season." },
+        "mandarins": { "title": "Mandarins", "desc": "Premium easy-peeling varieties combining excellent taste, attractive colour and strong shelf life for modern retail programmes." },
+        "specialty": { "title": "Specialty Citrus" },
+        "packaging": { "title": "Packaging", "desc": "5 kg, 10 kg and 15 kg open-top cartons · 15 kg telescopic cartons · 600 kg bulk bins. Dakahlia brand or private label." }
+      },
+      "grapes": {
+        "heading": "Our Table Grape Portfolio",
+        "intro": "A carefully selected range of premium seedless varieties developed to meet the quality, consistency and supply requirements of international markets.",
+        "seasonV": "May – July", "vineyardsV": "738 feddans", "expansionV": "100+ feddans / year", "marketsV": "Europe · UK · CIS · Middle East · Asia",
+        "green": { "title": "Green Seedless", "desc": "Crisp texture, balanced sweetness and attractive appearance for retail and fresh market programmes." },
+        "red": { "title": "Red Seedless", "desc": "Vibrant colour, crisp texture and rich flavour, consistent throughout the export season." },
+        "black": { "title": "Black Seedless", "desc": "Deep colour, exceptional sweetness and premium eating quality for high-value retail and export markets." },
+        "packaging": { "title": "Packaging", "desc": "500 g – 2 kg retail bags and trays · 5 kg and 10 kg wholesale cartons · Dakahlia brand or private label." }
+      },
+      "raisins": {
+        "heading": "Desert Gold Sun-Dried Raisins",
+        "intro": "For more than two decades our operations in Minya have benefited from one of Egypt's most favourable regions for grape cultivation and natural sun-drying — combining traditional drying methods with rigorous quality standards.",
+        "seasonV": "July – April", "moistureV": "12% – 18%", "originV": "Minya, Egypt", "packagingV": "10 kg cartons · 200 g & 500 g doypacks",
+        "goldenParadise": { "title": "Golden Paradise", "desc": "Super Thompson Seedless. Light golden colour, naturally sweet, jumbo berry size." },
+        "sultana": { "title": "Sultana", "desc": "H4 Seedless. Light golden appearance with balanced sweetness, in bold and medium sizes." },
+        "goldenSavour": { "title": "Golden Savour", "desc": "Selected seedless grapes. Light golden, naturally sweet, jumbo size." },
+        "dov": { "title": "Dried-on-the-Vine", "desc": "Super Thompson Seedless dried directly on the vine — characteristic brownish-black colour and rich flavour, jumbo size." },
+        "sizeChart": { "title": "Size Chart · berry count per kg" }
+      },
+      "dates": {
+        "heading": "Our Medjool Dates Portfolio",
+        "intro": "Prized for their naturally glossy skin, soft texture and rich sweetness — and a natural source of fibre, antioxidants, vitamins and essential minerals. Every batch moves through a controlled process of reception, disinfection, washing, sorting, packing and final inspection, with full traceability by pallet.",
+        "sizesV": "Super Jumbo · Jumbo · Large · Medium · Small", "moistureV": "19% – 21%", "waterActivityV": "0.70", "shelfLifeV": "Up to 24 months refrigerated",
+        "quality": { "title": "Quality Standard" },
+        "packaging": { "title": "Packaging & Container Loading", "desc": "250 g, 500 g, 1 kg and 5 kg packs, under our own brands or private label." },
+        "nutrition": { "title": "Nutrition · per 100 g" }
+      },
+      "oliveoil": {
+        "heading": "Our Olive Oil Portfolio",
+        "intro": "Produced from olives grown on our farms in Minya, nourished by the Egyptian sun and irrigated by deep underground aquifers. Crafted exclusively through mechanical extraction and cold pressing, then bottled in dark glass under controlled conditions — a balanced profile with notes of fresh olives, delicate pepperiness and a subtle almond finish.",
+        "varietiesV": "Coratina & Koroneiki", "availabilityV": "December – August", "methodV": "Hand-harvested, cold-pressed", "standardsV": "ISO 22000 · GLOBALG.A.P.",
+        "extraVirgin": { "title": "Extra Virgin Olive Oil", "desc": "From the finest hand-picked olives, with acidity of no more than 0.8%. Fruity notes of green and ripe olives complemented by fresh herbal aromas and a pleasantly peppery finish." },
+        "virgin": { "title": "Virgin Olive Oil", "desc": "A milder olive character while maintaining the authentic taste and aroma of freshly pressed olives. Free acidity does not exceed 2.0%." },
+        "packaging": { "title": "Packaging" }
+      },
+      "olives": {
+        "heading": "Pickle Tree Table Olives",
+        "intro": "A carefully selected range of premium table olives, produced from olives grown on our own farms and handled with care from harvest through packing — each variety chosen for its distinctive taste, texture and suitability for international markets.",
+        "egiziV": "October – May", "manzanilloV": "November – May", "picualV": "December – May", "packagingV": "150 kg drums · up to 84 per 40 ft",
+        "curing": { "title": "Curing Methods" },
+        "prep": { "title": "Preparations" }
+      }
+    },
+    "brands": { "viewAll": "View all brands" },
+    "quality": {
+      "lead": "Internationally recognised certifications across food safety, agricultural practice, ethical trade and environmental stewardship — plus full compliance with EU MRL, Russian phytosanitary and Asian market requirements.",
+      "seeAll": "See all certifications"
+    },
+    "supply": {
+      "badgeValue": "80,000t", "badgeLabel": "Exported annually",
+      "eyebrow": "Supply Reliability",
+      "heading": "Dependable programmes, at scale",
+      "lead": "With more than 20,000 feddans under cultivation and over 3,000 containers exported annually, we deliver dependable supply programmes at scale.",
+      "body": "Our geographically diversified production sites across northern and southern Egypt mitigate climatic risk, extend harvest windows and support an uninterrupted cold chain — ensuring consistent quality, prolonged shelf life and premium arrival condition in every market.",
+      "modelK": "Model", "modelV": "Vertically integrated",
+      "traceabilityK": "Traceability", "traceabilityV": "Field to destination",
+      "channelsK": "Channels", "channelsV": "Retail · Wholesale · Processing · HoReCa"
+    },
+    "sustainability": {
+      "li1": "💧 Water Efficiency — high-efficiency drip irrigation",
+      "li2": "🌿 Integrated Pest Management programmes",
+      "li3": "🏫 Community investment — a school in Minya",
+      "li4": "🚛 Cold chain optimisation",
+      "link": "Our approach to sustainability"
+    }
+  }
+}

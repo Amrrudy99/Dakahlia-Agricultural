@@ -1,0 +1,101 @@
+/* ════════════════════════════════════════════════════════════
+   THEME FIGMA-2 — bold sans agri-tech look inspired by the
+   referenced Figma / EcoHarvest-style layout, kept in Dakahlia's
+   navy/green/sand palette with real content. Loaded LAST.
+   ════════════════════════════════════════════════════════════ */
+
+/* ── Display type → bold sans (Sora), replaces Cormorant on Home ── */
+.h-xl,.h-lg,.h-md,.hero__title,.storyquote__q,.featcard__t{
+  font-family:"Sora",var(--f-display),sans-serif!important;letter-spacing:-.02em;font-style:normal!important;
+}
+.h-xl{font-weight:700}
+.h-lg{font-weight:700}
+.h-md{font-weight:700}
+.hero__title .accent{font-family:"Sora",sans-serif!important;font-style:normal!important;color:var(--green)}
+
+/* ── Pill buttons with a dark circle-arrow (Figma signature) ─── */
+.btn{border-radius:100px;font-family:"Sora",sans-serif;font-weight:600;letter-spacing:.01em;text-transform:none;font-size:14px;
+  padding:14px 26px;gap:12px}
+.btn .ar,.btn > span:last-child{
+  display:inline-flex;align-items:center;justify-content:center;font-size:14px;
+  transform:none!important;transition:transform .3s var(--ease)
+}
+.btn:hover .ar{transform:translateX(3px)!important}
+html[dir="rtl"] .btn .ar{transform:scaleX(-1)!important}
+html[dir="rtl"] .btn:hover .ar{transform:scaleX(-1) translateX(-3px)!important}
+.btn--leaf{--bg:var(--green);--fg:#fff;--bd:var(--green)}
+.btn--leaf:hover{--bg:var(--green-600)}
+.btn--ghost{padding:8px 22px;border-radius:100px}
+.btn--ghost .ar{display:none}
+.btn--sm{font-size:13px;padding:11px 22px}
+.btn--sm .ar{font-size:12px}
+
+/* ── Hero: floating stat badges (top-right cluster) — glass, drop-in ── */
+.hero{overflow:visible}
+.hero__float{position:absolute;z-index:3;display:flex;align-items:center;gap:10px;
+  background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.32);
+  border-radius:100px;padding:10px 20px 10px 10px;
+  backdrop-filter:blur(16px) saturate(160%);-webkit-backdrop-filter:blur(16px) saturate(160%);
+  box-shadow:0 18px 40px rgba(14,26,56,.24);font-family:"Sora",sans-serif;font-size:13px;font-weight:600;
+  transform-origin:center bottom;
+  opacity:0;animation:heroFloatDrop 3.8s linear both;}
+.hero__float b{display:block;font-size:15px;font-weight:700;line-height:1.1;color:#fff}
+.hero__float span:last-child{display:flex;flex-direction:column;line-height:1.15;color:rgba(255,255,255,.8)}
+.hero__float-ic{width:30px;height:30px;border-radius:50%;background:rgba(255,255,255,.18);
+  border:1px solid rgba(255,255,255,.3);display:flex;align-items:center;
+  justify-content:center;font-size:15px;flex:none}
+.hero__float--a{top:112px;inset-inline-end:4%;animation-delay:.5s}
+.hero__float--b{top:184px;inset-inline-end:11%;animation-delay:1.1s}
+/* Falls like a droplet: long slow fall, stretched thin while airborne,
+   squashes wide+flat on "impact" well below rest, then wobbles up and
+   settles — classic liquid-drop physics rather than a rigid bounce. */
+@keyframes heroFloatDrop{
+  0%{opacity:0;transform:translateY(-420px) scaleY(1.5) scaleX(.82) rotate(0deg);
+    animation-timing-function:cubic-bezier(.4,0,1,1)}
+  8%{opacity:1}
+  62%{transform:translateY(6px) scaleY(1.14) scaleX(.94) rotate(var(--rot,0deg));
+    animation-timing-function:cubic-bezier(.55,0,1,.45)}
+  74%{transform:translateY(46px) scaleY(.62) scaleX(1.3) rotate(var(--rot,0deg));
+    animation-timing-function:cubic-bezier(.16,1,.3,1)}
+  84%{transform:translateY(-10px) scaleY(1.14) scaleX(.92) rotate(var(--rot,0deg));
+    animation-timing-function:ease-in-out}
+  92%{transform:translateY(18px) scaleY(.93) scaleX(1.05) rotate(var(--rot,0deg));
+    animation-timing-function:ease-in-out}
+  97%{transform:translateY(-3px) scaleY(1.03) scaleX(.99) rotate(var(--rot,0deg));
+    animation-timing-function:ease-in-out}
+  100%{opacity:1;transform:translateY(0) scaleY(1) scaleX(1) rotate(var(--rot,0deg))}
+}
+.hero__float--a{--rot:-3deg}
+.hero__float--b{--rot:2deg}
+@media(prefers-reduced-motion:reduce){.hero__float{animation:none;opacity:1;transform:rotate(var(--rot,0deg))}}
+@media(max-width:900px){.hero__float{display:none}}
+
+/* ── Hero pill tags: keep, tune to Sora ───────────────────────── */
+.hero__tag{font-family:"Sora",sans-serif;font-weight:500}
+
+/* ── Story part 1: heading + equal image pair ─────────────────── */
+.storyhead{max-width:760px;margin-bottom:clamp(32px,4vw,52px)}
+.storyimgs{display:grid;grid-template-columns:1fr 1fr;gap:clamp(14px,2vw,24px)}
+.storyimgs img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:20px}
+
+/* ── Story part 2: big quote mark + narrative, full width ──────── */
+.storyquote{display:grid;grid-template-columns:1fr;gap:clamp(28px,4vw,48px)}
+@media(min-width:960px){.storyquote{grid-template-columns:1fr 1fr;align-items:center}}
+.storyquote__mark{font-family:"Sora",sans-serif;font-size:5rem;line-height:.6;color:var(--green);display:block;font-weight:700}
+.storyquote__q{font-size:clamp(1.7rem,2.6vw,2.3rem);line-height:1.18;margin-top:6px;max-width:22ch}
+.storyquote__cite{display:block;margin-top:16px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--steel);font-style:normal}
+
+/* ── Feature card → orange (matches reference) ────────────────── */
+.featcard{background:linear-gradient(155deg,#E08A2E,#C96A1B);color:#241205}
+.featcard__label{color:rgba(36,18,5,.65)}
+.featcard__t{color:#241205!important}
+.featcard__d{color:rgba(36,18,5,.78)}
+.featcard__badge{background:rgba(36,18,5,.12);border-color:rgba(36,18,5,.22)}
+.featcard__badge b{color:#241205}
+.featcard__cta{color:#241205;border-bottom-color:#241205}
+
+/* ── Trust band label ──────────────────────────────────────────── */
+.trustband__eyebrow{font-family:"Sora",sans-serif;font-weight:600;color:rgba(255,255,255,.85)}
+
+/* ── Body copy stays Inter for readability ────────────────────── */
+.lead,p,.muted{font-family:"Inter",sans-serif}

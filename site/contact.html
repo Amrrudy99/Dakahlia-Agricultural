@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-i18n="contact.pageTitle">Contact Us — Dakahlia Agricultural Development</title>
+<meta name="description" data-i18n="[content]contact.pageDescription" content="Get in touch with Dakahlia's export sales team — tell us your volumes, packaging formats and target season, and we'll follow up directly.">
+<link rel="icon" href="/assets/dakahlia-logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500;600;700&family=Amiri:ital,wght@0,400;0,700;1,400&family=Cairo:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/site.css">
+</head>
+<body class="has-hero">
+
+<a class="skip" href="#main">Skip to main content</a>
+
+<!--#include partials/header.html-->
+<!--#include partials/mobmenu.html-->
+
+<main id="main">
+
+<section class="p-hero">
+  <div class="p-hero__bg" style="background-image:url('/assets/img/packhouse.jpg')"></div>
+  <div class="wrap p-hero__in">
+    <a class="back-link" href="/index.html"><span class="ar-back">←</span> <span data-i18n="contact.backLink">Back to Home</span></a>
+    <p class="eyebrow eyebrow--light" data-i18n="contact.eyebrow">Contact Us</p>
+    <h1 class="h-xl p-hero__title" data-i18n="contact.title">Ready to build a long-term partnership?</h1>
+    <p class="lead" data-i18n="contact.lead">Have questions or are looking for a partnership? We're here to help.</p>
+  </div>
+</section>
+
+<section class="sec contact">
+  <div class="wrap">
+    <div class="grid2" style="align-items:start">
+      <form class="form rv" id="contactForm" novalidate>
+        <div class="form__row">
+          <div class="field"><label for="f-name" data-i18n="contact.form.name">Name</label><input id="f-name" name="name" type="text" required data-i18n="[placeholder]contact.form.namePlaceholder" placeholder="Your full name"></div>
+          <div class="field"><label for="f-company" data-i18n="contact.form.company">Company</label><input id="f-company" name="company" type="text" data-i18n="[placeholder]contact.form.companyPlaceholder" placeholder="Company name"></div>
+        </div>
+        <div class="form__row">
+          <div class="field"><label for="f-email" data-i18n="contact.form.email">Email</label><input id="f-email" name="email" type="email" required data-i18n="[placeholder]contact.form.emailPlaceholder" placeholder="you@company.com"></div>
+          <div class="field"><label for="f-country" data-i18n="contact.form.country">Country</label><input id="f-country" name="country" type="text" data-i18n="[placeholder]contact.form.countryPlaceholder" placeholder="Destination market"></div>
+        </div>
+        <div class="field">
+          <label for="f-product" data-i18n="contact.form.productLabel">Product Interest</label>
+          <select id="f-product" name="product">
+            <option value="" data-i18n="contact.form.selectPlaceholder">Select a product…</option>
+            <option data-i18n="contact.form.optPotatoes">Potatoes</option><option data-i18n="contact.form.optCitrus">Citrus</option><option data-i18n="contact.form.optGrapes">Table Grapes</option>
+            <option data-i18n="contact.form.optRaisins">Raisins — Desert Gold</option><option data-i18n="contact.form.optDates">Medjool Dates</option>
+            <option data-i18n="contact.form.optOliveOil">Olive Oil</option><option data-i18n="contact.form.optTableOlives">Table Olives — Pickle Tree</option>
+            <option data-i18n="contact.form.optPrivateLabel">Private Label Programme</option><option data-i18n="contact.form.optOther">Multiple / Other</option>
+          </select>
+        </div>
+        <div class="field"><label for="f-msg" data-i18n="contact.form.message">Message</label><textarea id="f-msg" name="message" data-i18n="[placeholder]contact.form.messagePlaceholder" placeholder="Volumes, packaging formats, target season…"></textarea></div>
+        <div>
+          <button class="btn btn--leaf" type="submit"><span data-i18n="contact.form.submit">Send Enquiry</span> <span class="ar">→</span></button>
+          <p class="formnote" id="formNote" role="status"></p>
+        </div>
+      </form>
+
+      <div class="rv rv-d2">
+        <div class="cinfo">
+          <div class="cinfo__k" data-i18n="contact.cinfo.exportSalesLabel">Export Sales</div>
+          <a href="mailto:export.sales@dakahlia.com">export.sales@dakahlia.com</a>
+        </div>
+        <div class="cinfo">
+          <div class="cinfo__k" data-i18n="contact.cinfo.generalLabel">General Enquiries</div>
+          <a href="mailto:info@dakahlia.com">info@dakahlia.com</a>
+        </div>
+        <div class="cinfo">
+          <div class="cinfo__k" data-i18n="contact.cinfo.followLabel">Follow</div>
+          <a href="https://www.linkedin.com/company/dakahlia-agricultural-development-co-/" target="_blank" rel="noopener">LinkedIn <span class="ar">→</span></a>
+          <a href="#" target="_blank" rel="noopener">Facebook <span class="ar">→</span></a>
+          <a href="#" target="_blank" rel="noopener">Instagram <span class="ar">→</span></a>
+        </div>
+        <div class="cinfo">
+          <div class="cinfo__k" data-i18n="contact.cinfo.servingLabel">Serving</div>
+          <p style="font-size:14.5px;color:rgba(255,255,255,.75)" data-i18n="contact.cinfo.servingText">Retail · Wholesale · Food processing · HoReCa — across Europe, the UK, CIS, Russia, the Middle East, Asia and North America.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!--#include partials/footer.html-->
+<script src="/assets/js/site.js" defer></script>
+</body>
+</html>

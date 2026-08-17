@@ -1,0 +1,243 @@
+/* ════════════════════════════════════════════════════════════
+   DESIGN LAYER — content-forward editorial (no boxes).
+   Loads AFTER site.css + pages.css so plain selectors win.
+   Keeps: Fraunces display, crop-name watermark, cinematic heroes,
+   product image mosaic, ambient section glows, gradient meters.
+   Removes: frosted cards, borders, drop-shadows, hover lifts —
+   content sits directly on the section, structured by hairline
+   rules, accent ticks, spacing and type.
+   ════════════════════════════════════════════════════════════ */
+:root{
+  --media-r:14px;                       /* editorial imagery only */
+  --glow-green:rgba(4,121,62,.10);
+  --glow-sand:rgba(226,224,27,.11);
+  --rule:rgba(20,30,60,.14);            /* hairline on light */
+  --rule-d:rgba(255,255,255,.16);       /* hairline on dark  */
+}
+
+/* Fraunces reads darker than Cormorant; let optical sizing breathe. */
+.h-xl,.h-lg,.h-md,.display,.hero__title,.p-hero__title,
+.pcard__t,.hl__t,.tmile__title,.ncard__title,.card__t{font-optical-sizing:auto}
+.h-xl,.hero__title{letter-spacing:-.025em}
+
+/* ── Ambient section glows (kept, softened) ────────────────── */
+.sec{isolation:isolate}
+.sec > .wrap, .sec > .wrap-wide{position:relative;z-index:1}
+.sec--parchment,.sec--white,.sec--dark,.sec--forest{overflow:hidden}
+.sec--parchment::before,.sec--white::before,.sec--dark::before,.sec--forest::before{
+  content:"";position:absolute;z-index:0;pointer-events:none;
+  width:min(760px,64%);aspect-ratio:1;border-radius:50%;filter:blur(24px);top:-16%;inset-inline-end:-8%;
+}
+.sec--parchment::before{background:radial-gradient(circle at 65% 35%,var(--glow-green),transparent 62%)}
+.sec--white::before{background:radial-gradient(circle at 65% 35%,var(--glow-sand),transparent 62%);inset-inline-end:auto;inset-inline-start:-10%;top:24%}
+.sec--dark::before{background:radial-gradient(circle at 60% 40%,rgba(98,188,84,.18),transparent 60%)}
+.sec--forest::before{background:radial-gradient(circle at 60% 40%,rgba(98,188,84,.16),transparent 60%)}
+
+/* ── Cinematic hero (kept) ─────────────────────────────────── */
+.p-hero:not(.p-hero--product){
+  padding-block:clamp(140px,18vh,180px) clamp(40px,6vw,60px);
+  min-height:clamp(400px,56vh,560px);display:flex;align-items:flex-end;
+}
+.p-hero:not(.p-hero--product) .p-hero__bg{opacity:.5;transform:scale(1.03)}
+.p-hero:not(.p-hero--product)::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;
+  background:linear-gradient(180deg,rgba(14,26,56,.36) 0%,rgba(14,26,56,.12) 34%,rgba(14,26,56,.66) 100%)}
+.p-hero::before{content:"";position:absolute;z-index:1;pointer-events:none;inset-block:0;inset-inline-end:-10%;
+  width:60%;background:radial-gradient(circle at 78% 20%,rgba(98,188,84,.20),transparent 60%)}
+.p-hero .p-hero__in{position:relative;z-index:3}
+.p-hero__title{max-width:20ch}
+.p-hero .ghost{z-index:2}
+
+/* ── Crop-name watermark (kept) ────────────────────────────── */
+.ghost{position:absolute;z-index:0;font-family:var(--f-display);font-weight:300;color:transparent;
+  -webkit-text-stroke:1px rgba(20,28,46,.09);font-size:clamp(6.5rem,19vw,17rem);line-height:.7;
+  letter-spacing:-.03em;pointer-events:none;user-select:none;white-space:nowrap;text-transform:uppercase}
+.ghost--light{-webkit-text-stroke-color:rgba(255,255,255,.13)}
+.sec--parchment .ghost{-webkit-text-stroke-color:rgba(20,28,46,.07)}
+.sec--white .ghost{-webkit-text-stroke-color:rgba(20,28,46,.06)}
+html[dir="rtl"] .ghost{display:none}
+
+/* ── Editorial imagery (kept, shadows removed) ─────────────── */
+.frow__media,.spec__media,.hero__media img,.hero__media video{border-radius:var(--media-r)}
+#story img,.grid2 img{border-radius:var(--media-r)!important}
+.pcard{border-radius:var(--media-r);box-shadow:none}
+.pcard:hover{transform:none;box-shadow:none}
+
+/* Product image mosaic (kept) */
+.prodgrid--mosaic{display:grid;gap:clamp(12px,1.6vw,20px);grid-template-columns:repeat(2,1fr)}
+@media(min-width:820px){
+  .prodgrid--mosaic{grid-template-columns:repeat(4,1fr);grid-auto-rows:clamp(200px,21vw,290px)}
+  .prodgrid--mosaic .pcard--feat{grid-column:span 2;grid-row:span 2}
+  .prodgrid--mosaic .pcard--wide{grid-column:span 2}
+}
+.prodgrid--mosaic .pcard{aspect-ratio:auto;height:100%;min-height:200px}
+
+/* ════════ FLATTEN EVERYTHING BOXED → content-direct ════════ */
+
+/* Home hero quick facts: inline, divider-separated (no box) */
+.hero__chips{display:flex;flex-wrap:wrap;gap:0;margin-top:36px;border-top:1px solid rgba(255,255,255,.22);padding-top:24px}
+.hero__chip{background:none;border:0;backdrop-filter:none;-webkit-backdrop-filter:none;border-radius:0;
+  padding:0 clamp(20px,3vw,40px);display:flex;flex-direction:column;gap:6px;
+  border-inline-start:1px solid rgba(255,255,255,.22)}
+.hero__chip:first-child{padding-inline-start:0;border-inline-start:0}
+.hero__chip b{font-family:var(--f-display);font-weight:400;font-size:1.7rem;color:var(--sand);line-height:1}
+.hero__chip span{font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:rgba(255,255,255,.62)}
+
+/* Indexed stat band (kept) */
+.stats__grid{counter-reset:st}
+.stats .stat{counter-increment:st;position:relative}
+.stats .stat::before{content:"0" counter(st);position:absolute;top:16px;inset-inline-end:18px;
+  font-size:10px;letter-spacing:.2em;color:rgba(255,255,255,.3)}
+
+/* Portfolio tabs → minimal underline (no pill box) */
+.tab{background:none!important;border:0;border-radius:0;padding:12px 4px;color:var(--steel);
+  -webkit-backdrop-filter:none;backdrop-filter:none;border-bottom:2px solid transparent}
+.tab:hover{color:var(--navy);border-color:var(--rule)}
+.tab[aria-selected="true"]{background:none!important;color:var(--navy);border-color:var(--green)}
+.tabs{gap:clamp(18px,3vw,34px);border-bottom:1px solid var(--rule)}
+
+/* Home fact tiles → clean columns with a top accent rule */
+.spec__facts{gap:clamp(20px,2.4vw,32px)!important}
+.spec__facts .fact,.frow .fact{background:none!important;border:0!important;border-radius:0!important;
+  box-shadow:none!important;-webkit-backdrop-filter:none;backdrop-filter:none;padding:18px 0 0;
+  border-top:1px solid var(--rule)}
+.frow .fact{display:flex;flex-direction:column;gap:6px}
+
+/* Home packhouse badge → plain caption over image */
+.frow__badge{background:none!important;border:0!important;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none;
+  border-radius:0;color:#fff;text-shadow:0 2px 16px rgba(0,0,0,.5);padding:0}
+.frow__badge b{color:#fff}
+.frow__badge span{color:rgba(255,255,255,.8)}
+
+/* Brands → borderless entries, hairline rule + logo left-aligned */
+.bcard{background:none!important;border:0!important;box-shadow:none!important;-webkit-backdrop-filter:none;backdrop-filter:none;
+  border-radius:0;border-top:1px solid var(--rule);padding:30px 0 0;transform:none!important}
+.bcard:hover{transform:none!important;box-shadow:none!important}
+.bcard__logo{height:auto;place-items:start;margin-bottom:28px}
+.bcard__logo img{max-height:clamp(120px,13vw,180px);max-width:90%;width:auto;object-fit:contain}
+#private-label{background:none!important;border:0!important;border-top:2px solid var(--green)!important;color:inherit!important}
+#private-label p{color:var(--steel)!important}
+
+/* Quality certifications → hairline ledger grid (no floating cells) */
+.certgrid{gap:1px;background:var(--rule-d);border:1px solid var(--rule-d);border-radius:0}
+.certcell{background:var(--navy-950);border:0;border-radius:0;-webkit-backdrop-filter:none;backdrop-filter:none}
+.certcell:hover{transform:none}
+.certcell img{background:#fff;border-radius:6px;padding:10px;max-height:74%}
+.certcell--text{background:var(--navy-950)}
+
+/* Quality pipeline → hairline ledger, numbered steps */
+.pipeline{gap:1px;background:var(--rule-d);border:1px solid var(--rule-d);border-radius:0}
+.pstep{background:var(--navy-950)!important;-webkit-backdrop-filter:none;backdrop-filter:none;border:0;border-radius:0}
+
+/* Sustainability meters (kept) */
+.bar{height:4px;border-radius:100px;background:rgba(255,255,255,.16)}
+.bar i{background:linear-gradient(90deg,var(--green),var(--sand));border-radius:100px}
+
+/* About timeline + Careers areas → hairline ledger */
+.timeline,.careers-areas{background:var(--rule-d);border:1px solid var(--rule-d);border-radius:0;gap:1px}
+.tmile,.areacard{background:var(--navy-950)!important;-webkit-backdrop-filter:none;backdrop-filter:none;border:0;border-radius:0}
+
+/* Highlights → borderless, accent bar + text */
+.hl{background:none!important;border:0!important;box-shadow:none!important;-webkit-backdrop-filter:none;backdrop-filter:none;
+  border-radius:0;padding:24px 0 0;transform:none!important}
+.hl:hover{transform:none!important;box-shadow:none!important}
+.hl::before{top:0}
+
+/* Values / offer → borderless columns, top accent rule */
+.tilegrid{display:grid;gap:clamp(28px,3vw,48px);grid-template-columns:repeat(auto-fit,minmax(220px,1fr));background:none!important;border:0!important}
+.tile{background:none!important;border:0!important;box-shadow:none!important;-webkit-backdrop-filter:none;backdrop-filter:none;
+  border-radius:0;padding:24px 0 0!important;position:relative;border-top:1px solid var(--rule);transform:none!important}
+.tile:hover{transform:none!important;box-shadow:none!important}
+
+/* News → editorial: image + text directly, no card frame */
+.ncard{background:none!important;border:0!important;box-shadow:none!important;border-radius:0;transform:none!important}
+.ncard:hover{transform:none!important;box-shadow:none!important}
+.ncard__media{border-radius:var(--media-r);aspect-ratio:16/10}
+.ncard__body{padding:20px 0 0}
+.ncard:hover .ncard__media img{transform:scale(1.03)}
+
+/* CTA bands → flat row with a hairline divider (no panel) */
+.ctaband{background:none!important;border:0!important;box-shadow:none!important;-webkit-backdrop-filter:none;backdrop-filter:none;
+  border-radius:0;border-top:1px solid var(--rule);padding:clamp(34px,4vw,52px) 0 0}
+.sec--dark .ctaband,.sec--forest .ctaband{border-top-color:var(--rule-d)}
+
+/* ════════ PRODUCT PAGES (.p-page) — flatten glass ════════ */
+.p-page .glass{background:none!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;
+  border:0!important;box-shadow:none!important;border-radius:0!important}
+.p-body{background:linear-gradient(180deg,#fff,#faf8f4)}
+.p-body::before{display:none}
+/* at-a-glance over hero photo → divider-separated stats */
+.p-glance{gap:0;border-top:1px solid rgba(255,255,255,.24);padding-top:24px}
+.p-glance__tile{padding:0 clamp(18px,2.4vw,34px)!important;border-inline-start:1px solid rgba(255,255,255,.24)}
+.p-glance__tile:first-child{padding-inline-start:0;border-inline-start:0}
+/* spec tables → plain hairline rows */
+.p-page .table-wrap{border:1px solid var(--rule)!important;border-radius:0!important;overflow:hidden}
+.p-page .spec-table th{background:rgba(20,30,60,.04)}
+/* variety blocks → hairline separated */
+.p-page .var-card{border-top:1px solid var(--rule)!important;padding:26px 0 0!important;margin-bottom:26px}
+/* sidebar → borderless, sticky, hairline top */
+.p-side{padding:26px 0 0!important;border-top:2px solid var(--green)}
+
+@media(prefers-reduced-motion:reduce){
+  .pcard:hover img,.ncard:hover .ncard__media img{transform:none}
+}
+
+/* private-label entry link + contact CTA divider on dark backgrounds */
+#private-label .link-ar{color:var(--navy)!important;border-color:var(--navy)!important}
+.contact .ctaband,.sec.contact .ctaband{border-top-color:var(--rule-d)}
+
+/* Pipeline is on a LIGHT (parchment) section — render as direct columns
+   with a top rule + numeral, not a dark ledger. Overrides the dark rule above. */
+.pipeline{background:none!important;border:0!important;gap:clamp(28px,3.4vw,52px)!important}
+.pstep{background:none!important;color:var(--charcoal)!important;border-top:1px solid var(--rule);
+  border-radius:0;padding:26px 0 0!important}
+.pstep h3{color:var(--charcoal)!important}
+.pstep p{color:var(--steel)!important}
+.pstep__n{color:var(--sand-d,#a9873f);opacity:.7!important}
+
+/* ════════════════════════════════════════════════════════════
+   POLISH PASS — typography refinement, alignment, a11y, details
+   ════════════════════════════════════════════════════════════ */
+
+/* Type — a touch more presence on section headings; tighter display tracking */
+.h-xl{line-height:1.0;letter-spacing:-.03em}
+.h-lg{font-weight:400;line-height:1.05;letter-spacing:-.022em}
+.h-md{letter-spacing:-.008em}
+.lead{color:#3c4354;line-height:1.68}
+.eyebrow{letter-spacing:.2em;font-size:10.5px}
+.eyebrow::before{width:26px}
+
+/* Certifications — fixed even columns (12 items divide cleanly), equal cells */
+.certgrid{grid-template-columns:repeat(2,1fr)}
+@media(min-width:600px){.certgrid{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:980px){.certgrid{grid-template-columns:repeat(6,1fr)}}
+.certcell{aspect-ratio:4/3;min-height:0;padding:16px}
+.certcell img{max-height:60%;max-width:82%}
+
+/* Remove the stat index tick — restraint over decoration */
+.stats .stat::before{content:none}
+
+/* Packhouse badge — legible caption via a soft gradient at the image foot */
+.frow__media{position:relative}
+.frow__media::after{content:"";position:absolute;inset:0;border-radius:var(--media-r);pointer-events:none;
+  background:linear-gradient(to top,rgba(14,26,56,.6),transparent 42%)}
+.frow__badge{position:relative;z-index:1}
+
+/* Divider stacks: on narrow screens use top rules, not side rules */
+@media(max-width:620px){
+  .hero__chips{flex-direction:column;gap:0;align-items:stretch}
+  .hero__chip{border-inline-start:0;padding-inline-start:0;padding-block:12px;
+    border-top:1px solid rgba(255,255,255,.22)}
+  .hero__chip:first-child{border-top:0;padding-top:0}
+  .p-glance{grid-template-columns:1fr;gap:0}
+  .p-glance__tile{border-inline-start:0!important;padding-inline-start:0!important;padding-block:14px 0;
+    border-top:1px solid rgba(255,255,255,.24)}
+  .p-glance__tile:first-child{border-top:0}
+}
+
+/* Keyboard focus — visible ring everywhere (quality floor) */
+a:focus-visible,button:focus-visible,.btn:focus-visible,.tab:focus-visible,
+input:focus-visible,select:focus-visible,textarea:focus-visible{
+  outline:2px solid var(--green);outline-offset:3px;border-radius:2px}
+
+/* Links — refined underline offset for the arrow links */
+.link-ar{text-underline-offset:4px}
